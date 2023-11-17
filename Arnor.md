@@ -1,18 +1,18 @@
 # **Men-at-Arms**
 
-1. Arnorian Soldiers
+### Arnorian Soldiers
 
 The foot-soldiers of Arnor, these warriors are known for their heavy armor and ability with spear, shield, and sword.
 
-2. Arnorion Bowmen
+### Arnorion Bowmen
 
 Arnor possesses a long tradition of archery, in hunting, recreation, and in warfare. The most skilled and strong of the Arnorians are rumored to even wield heirloom steelbows.
 
-3. Arnorian Cavalry
+### Arnorian Cavalry
 
 In comparison to Gondor, the wide plains of Arnor led to a swift adopting of cavalry in both civil and military life. The cavalry of Arnor, while not the greatest in the world, is known for their fine breeding and well-equipped nature.
 
-4. Wardens of Annúminas
+###  Wardens of Annúminas
 
 An elite of an elite, the Wardens of Annúminas are the guardians of the city of Elendil, pulling from the greatest warriors of the Dúnedain.
 
