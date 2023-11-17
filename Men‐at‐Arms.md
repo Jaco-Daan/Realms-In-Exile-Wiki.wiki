@@ -104,6 +104,68 @@
 
 # Human Men-at-Arms
 
+### Black Numenorean Men-at-Arms
+
+* Abrazanim Nardutârik
+> The King's Men are famed for their grand marine forces, but there are many other forces eager to fight for the King's mens cause. The Abrazanim Nardutârik are among those. The name translates as 'The Steadfast Tower-soldiers' for the large tower shields they wield in battle.
+* Abrazanim Narduburôda
+> The King's Men are famed for their grand marine forces, but there are many other forces eager to fight for the King's mens cause. The Abrazanim Narduburôda are among those. The name translates as 'The Steadfast Heavy-soldiers' for the halberds they wield in battle.
+* Abrazanim Nardubawîb
+> The King's Men are famed for their grand marine forces, but there are many other forces eager to fight for the King's mens cause. The Abrazanim Nardubawîb (translated as 'The Steadfast Wind-soldiers' for the sound of their arrows whistles on the wind.) are among those.
+
+### Ar-Adunaim Men-at-Arms
+
+* Naru n'Aru Royal Guard
+> Naru n'Aru is Adûnaic for King's Men for these men are the heirs of ancient Númenor. They claim allegiance to the ideals of Ar-Pharazôn the Golden, last king of Númenor and do not acknowledge the legitimacy of the line of Elendil and the claims of the Faithful.
+* Adunâim Armsmen
+> The lords of Ar-Adunâim claim lordship to the lost throne of Númenor and that of all realms in exile, this have lead many who claim kinship to the King's men uniting and fight under the same cause, these are the Adûnâim Armsmen.
+
+### Ar-Adunaim Men-at-Arms
+
+* Adûnakhôri
+> They call themselves Lords of the West, even if their Númenórean heritage has vained, after centuries spent in Umbar between lesser men. What is not spent, however, is their hatred for The Faithful and the Line of Stewards and Kings who rule and have ruled the realm of Gondor.
+* Zimranardû
+> Zimranardû or 'Jewel-soldiers' the main fighting force of the Castamir House, also called "the Umbar Usurpers" by their foes were originally Gondorians, faithful to Castamir, who believed only true-blooded Númenóreans should hold the throne of Gondor.
+
+### Sauron Faith Men-at-Arms
+
+* Servants of the Eye
+> Black Númenóreans whom given themselves into service of the Lidless Eye. Being cold executioners as they massacre the enemy ranks, with fearsome charges and great swords. These harbingers of darkness are a foe of terror that only the bravest can hope to stand against.
+
+### Easterling Men-at-Arms
+
+* Szrel-Kain Executioners
+> Trained in the depths of the Seat of Tyrants. The Executioners are faceless agents of the Tyrant of Szreldor. Acting as an elite fighting force when gathered, these men and women of immense cruelty pursue their foes with gilded glaives.
+
+### Khand Men-at-Arms
+
+* Variag Horse Archers
+> Since time immemorial, the compound bows of the horse-bound Variags, wrought from the horns of the Kine of Rhûn, have struck fear into the peoples of central Middle-earth.
+* Windriders of Khand
+> From the windswept plains of Khand, the Windriders are feared near and far, raiders that will travel the whole earth.
+* Variag Axemen
+> Wielding short axes on horseback and great hewing axes on foot, the Men of Khand are fierce on the field.
+* Variag Long Pikemen
+> Long pikement form the main infantry of the Khand Easterlings, and are known for their golden-bronze scaled armor, helmets and long pikes.
+
+### Dorwinion Men-at-Arms
+
+* Vintner Court Paladins
+> Clad in shining armour and gambesons of deep burgundy, these skilled hoursemen have risen from the low nobility of the Winelords, seeking to prove their worth in battle.
+* Thorn Guard
+>Hired on permanent retainers by the Master Merchants, these halberdiers guard trade caravans in times of peace but are more than capable of defending the realm when war rears its ugly head.
+* Vineyard Bowmen
+>The strongest and fastest labourers are picked from Dorwinion's fields are afforded time to train as archers to ward off Easterling raids. While not as skilled as the professional soldiery, they offer an edge over the common levy.
+
+### Isengard Dunlending Men-at-Arms
+
+* Dunlending Huntsmen
+> Hunting is a necessity, but the game is scarce and well-adapted to the terrain of Dunland. These hunters are experts with their long knives and throwing axes.
+* Dunlending Axemen
+> Bearing axes, the men of Dunland have long learned the ways of hewing down men as they would trees.
+* Dunlending Horsemen
+> Hardy outriders, the swift horseman of harsh Dunland know how to maneuver in the hills.
+
 # Dwarven Men-at-Arms
 
 ### Longbeard Men-at-Arms
@@ -179,3 +241,17 @@
 > Crewed by teams of Uruk-hai engineers, these war machines wrought of wood and iron hurl javilins and rocks at enemy defences.
 * Uruk-hai Berserkers
 > These Uruk-hai are even larger and more vicious than their peers. Utterly devoted to Saruman, they wield double-bent swords with finely-honed edges, capable of tearing effortlessly through leather armour and necks alike.
+
+### Dol Guldur Men-at-Arms
+
+* Morgul Wights
+> These are wights inhabiting the embalmed bodies of great warriors, and before them the living fall to the ground, powerless. They have a grip stronger and colder than iron, and they will feast on the living.
+* Blighted Trappers
+> Parasitic spores and cling to their broken bodies. Husks with no will of their own, the blight of Dol Guldur seeps into the very veins of these former woodmen as they shamble into battle against their own people.
+* Giant Spiders
+> The distant spawn of Ungoliant, the giant spiders have a crude but cruel intellect to them and grow ever bolder and many as the Shadow lengthens upon the world.
+
+#  Maia Men-at-Arms
+
+* Rabbit Riders
+> Trained by Radagast the Brown himself, these trusty sleds rule the battlefields of the Anduin Vale.
