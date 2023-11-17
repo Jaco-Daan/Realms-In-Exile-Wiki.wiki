@@ -1,4 +1,24 @@
 # Title History
+
+1. Thorondor
+> T.A. 861-936
+2. Turambar
+> T.A. 936-1001
+3. Ciryon
+> T.A. 1001-1079
+4. Tarandil
+> T.A. 1079-1153
+5. Calimendil
+> T.A. 1153-1235
+6. Tarcil
+> Victorious claimant of the Cardolani succession crisis due to the support of house Caladir and [Arthedain](https://github.com/Jaco-Daan/realms_in_exile_wiki/wiki/Arthedain). In the continuing feuds among the Cardolani nobility, Tarcil is poisoned. T.A. 1235-1287
+7. Tarastôr
+> Tarastor of Cardolan, last King thereof. His death brings an end to the direct line of Thorondor and the Kings of Cardolan. His aunt's son takes over the title of 'Prince of Cardolan'.
+8. Tarmacil
+> Prince Tarmacil of Cardolan, first of the Princes of the line of Dol Caladir.
+9. Osthir
+> Last Prince of Cardolan - his daughter is bethrothed and marries King Araphor.
+
 # Special Buildings
 
 ###  Barad Girithlin
@@ -23,6 +43,6 @@ The aftermath would see the rebellious nobility of Cardolan humbled, but also se
 
 The Devastation of Cardolan, also known as the Devastation of 1409, refers to the invasion and subsequent damage caused to Cardolan by the kingdom of Angmar in T.A. 1409.
 
-Angmar, having succesfully drawn the majority of the forces of Cardolan and Arthedain northward to the Barrow-downs and Weather-hills, were able to march into the heartland of northern Cardolan with only minimal resistance, pillaging and burning as they went. Eventually the coalition forces of Arthedain, Cardolan, Lindon and Saralain under the newly crowned King Araphant were able to stop the advance through Cardolan at three decisive battles: the Battle of the Crossings at Sarn Ford, the Battle of the Keep at Argond, and the Battle of the Downs at Minas Mollost. Even with these pyrrhic triumphs, it would take two more years for all of Angmar's now scattered forces to be hunted down and rooted out of Cardolan, with the last army being destroyed outside Barad Girithlin in 1411.
+Angmar, having succesfully drawn the majority of the forces of Cardolan and [Arthedain](https://github.com/Jaco-Daan/realms_in_exile_wiki/wiki/Arthedain) northward to the Barrow-downs and Weather-hills, were able to march into the heartland of northern Cardolan with only minimal resistance, pillaging and burning as they went. Eventually the coalition forces of Arthedain, Cardolan, Lindon and Saralain under the newly crowned King Araphant were able to stop the advance through Cardolan at three decisive battles: the Battle of the Crossings at Sarn Ford, the Battle of the Keep at Argond, and the Battle of the Downs at Minas Mollost. Even with these pyrrhic triumphs, it would take two more years for all of Angmar's now scattered forces to be hunted down and rooted out of Cardolan, with the last army being destroyed outside Barad Girithlin in 1411.
 
-The Devastation would leave permanent and drastic impacts on Cardolan. Though still held by the Dunedain until the later Great Plague, Cardolan was substantially depopulated and its infrastructure greatly damaged. Many of the Dunedain of the region chose to either migrate to Arthedain or move closer to its border, with governance of the region being shifted away from the old Princely capital of Argond towards a governorship stationed in Iarond.
+The Devastation would leave permanent and drastic impacts on Cardolan. Though still held by the Dunedain until the later Great Plague, Cardolan was substantially depopulated and its infrastructure greatly damaged. Many of the Dunedain of the region chose to either migrate to [Arthedain](https://github.com/Jaco-Daan/realms_in_exile_wiki/wiki/Arthedain) or move closer to its border, with governance of the region being shifted away from the old Princely capital of Argond towards a governorship stationed in Iarond.
