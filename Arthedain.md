@@ -22,7 +22,7 @@
 12. Arveleg II 
 > Noted for having nothing of note happen in his reign.
 13. Araval 
-1. The Victorious - his reign saw Angmar once more defeated and pushed back, though attempts to resettle Cardolan failed.
+> The Victorious - his reign saw Angmar once more defeated and pushed back, though attempts to resettle Cardolan failed.
 14. Araphant
 15. Arvedui 
 > Last king of Arthedain, drowned in the Ice-bay of Forochel.
