@@ -106,7 +106,7 @@
 
 # Dwarven Men-at-Arms
 
-### Longbeards
+### Longbeard Men-at-Arms
 
 * Craban Azgîth
 > The "Raven Eyes" make use of the ancient longbeard tradition of speaking with the highly inteligent Ravens of Erebor and the Iron Hills.
@@ -121,7 +121,7 @@
 * Higêm Thinbîn
 > The "Rolling Thunder".
 
-### Firebeards
+### Firebeard Men-at-Arms
 
 * Shumzrâkâz
 > The "flame wardens" make use of the ancient longbeard tradition of speaking with the highly inteligent Ravens of Erebor and the Iron Hills.
@@ -136,7 +136,7 @@
 
 # Orc Men-at-Arms
 
-### Mordor
+### Mordor Men-at-Arms
 
 * Olog-hai
 > The Olog-hai are described as being taller than a Man, covered in spiky scales, carrying war hammers, large swords, or spiked maces, and bucklers.
@@ -155,7 +155,7 @@
 * Dush-hai Warband
 > Empowered by noxious potions and crude magics, the Dush-hai Warbands are the hammer by which the secretive cabals maintain their control over their rowdy kin.
 
-### Uruk-hai
+### Uruk-hai Men-at-Arms
 
 * Uruk-hai Harriers
 > Lean, nimble and resistant to sunlight. These Uruk-hai move quickly and in packs, persistantly harassing their foe with relentless fervour.
