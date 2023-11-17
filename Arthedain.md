@@ -1,5 +1,6 @@
 # Title History
-1.  Amlaith | First King of Arthedain. Quarreled with his brothers even long before he ascended the throne, upon his ascension they strove against him, fracturing and destroying the kingdom.
+1.  Amlaith 
+> First King of Arthedain. Quarreled with his brothers even long before he ascended the throne, upon his ascension they strove against him, fracturing and destroying the kingdom.
 2.  Beleg | Oversaw the Twelve Year War shortly after his ascension to the throne of Arthedain
 3.  Mallor | During his reign the Dúnedain first encountered the Hobbits.
 4.  Celepharn
