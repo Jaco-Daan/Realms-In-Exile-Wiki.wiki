@@ -2,20 +2,33 @@
 
 # Elven Cultures
 
-## Minyar
+### 1st Generation
 
-### Vanyar
+* Minyar
+* Tatyar
+* Nelyar
 
-## Tatyar
+### 2nd Generation
 
-### Noldor
+* Vanyar
+* Noldor
+* Teleri
+* Avari
 
-## Nelyar
-### Teleri
-* Falmari
+### 3rd Generation
+
 * Sindar
+* Falathrim
 * Nandor
+* Penni
+
+### 4th Generation
+
 * Laiquendi
+* Sirrandrai
+* Galadhrim
+* Lasgalendrim
+* Silvan
 
 # Dwarven Cultures
 
