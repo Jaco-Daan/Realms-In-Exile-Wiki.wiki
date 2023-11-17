@@ -34,4 +34,12 @@
 > ‘The Tomb of the Ancestors’ was one of the great barrows of northern Eriador. Though less storied than the ancient sites of Tyn Gorthad or Nelvorin, its origins can still be traced as far back as the late Second Age. Its founding burial was likely that of the first Hillmen king, who through conquest and long rule united the local Angmarrim and Daen into one people after years of conflict. Though the hillmen tribes often fought among themselves in the generations after, they still revered the Athaircuile, and later Hillmen kings earned a burial in the barrow’s cavernous sepulchre.
 
 # Duchies
+* Cameth Brin
+* Hithaeglir Harad
+* Dor En Egladil
+* Hithaeglir Forn
+* Dol Tiriamon
+* Dul Glandagol
+* Dyr Eldanaryon
+
 # Region History
