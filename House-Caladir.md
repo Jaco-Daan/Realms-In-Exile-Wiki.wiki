@@ -1,9 +1,9 @@
 # Origin
-Greatest of the houses of Cardolan, House Caladir was established in 2335 by Calatar, a minor noble of Andustar. Falling in love with a local Eriadorim woman in his time in the colonies, he wed her and return to Numenor, but was met with scorn and was basically blocked from the court, derided for his lowly marriage.
+Greatest of the houses of [Cardolan](https://github.com/Jaco-Daan/realms_in_exile_wiki/wiki/Cardolan), House Caladir was established in 2335 by Calatar, a minor noble of Andustar. Falling in love with a local Eriadorim woman in his time in the colonies, he wed her and return to Numenor, but was met with scorn and was basically blocked from the court, derided for his lowly marriage.
 
-Smarting, Calatar decided to return to the colonies in the future lands of Cardolan. Using his wife's local connections and his own considerable wealth, he built a palatial complex in Argond, and swiftly established himself as the pre-eminent colonial lord of the region which would one day bear his houses name, Dol Caladir.
+Smarting, Calatar decided to return to the colonies in the future lands of [Cardolan](https://github.com/Jaco-Daan/realms_in_exile_wiki/wiki/Cardolan). Using his wife's local connections and his own considerable wealth, he built a palatial complex in Argond, and swiftly established himself as the pre-eminent colonial lord of the region which would one day bear his houses name, Dol Caladir.
 
-In time house Caladir became a kingmaker in colonial and then Arnorian politics, their allegiance vital to the control of Cardolan. King Valandil of Arnor's queen, Finduilas, came from house Caladir, and the line would become the Princes of Cardolan after the death of King Tarantor of Cardolan.
+In time house Caladir became a kingmaker in colonial and then Arnorian politics, their allegiance vital to the control of [Cardolan](https://github.com/Jaco-Daan/realms_in_exile_wiki/wiki/Cardolan). King Valandil of Arnor's queen, Finduilas, came from house Caladir, and the line would become the Princes of Cardolan after the death of King Tarantor of Cardolan.
 
 # Family members & associated history
 
@@ -53,12 +53,12 @@ In time house Caladir became a kingmaker in colonial and then Arnorian politics,
 37. Elendin
 38. Losse
 39. Maiandur
-> Wedded Nirnadel, sister of King Tarcil of Cardolan.
+> Wedded Nirnadel, sister of King Tarcil of [Cardolan](https://github.com/Jaco-Daan/realms_in_exile_wiki/wiki/Cardolan).
 40. Glorwen
 41. Tarmacil
-> Prince Tarmacil of Cardolan, first of the Princes of the line of Dol Caladir.
+> Prince Tarmacil of [Cardolan](https://github.com/Jaco-Daan/realms_in_exile_wiki/wiki/Cardolan), first of the Princes of the line of Dol Caladir.
 42. Nehte
 43. Osthir
-> Last Prince of Cardolan - his daughter is bethrothed and marries King Araphor. T.A. 1309 - Dies in the battle of the Barrow-downs and kingdom of Cardolan dissolves with him.
+> Last Prince of [Cardolan](https://github.com/Jaco-Daan/realms_in_exile_wiki/wiki/Cardolan) - his daughter is bethrothed and marries King Araphor. T.A. 1309 - Dies in the battle of the Barrow-downs and kingdom of Cardolan dissolves with him.
 44. Gwelwen
 45. Nirnadel
