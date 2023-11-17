@@ -1,6 +1,14 @@
 # Title History
 # Special Buildings
+
+* Barad Girithlin
+* Súthure
+* Argond
+* Tharbad
+* Thalion
+
 # Duchies
+
 # Region History
 
 ## Cardolan Civil War
