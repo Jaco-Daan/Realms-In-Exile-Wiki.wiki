@@ -68,6 +68,15 @@
 
 # Duchies
 
+* Minhiriath
+* Dol Caladir
+* Ethir Gwathlo
+* Eryn Vorn
+* Girithlin
+* Tyrn Hodhath
+* Dyr Maenason
+* Faerdor
+
 # Region History
 
 ## Cardolan Civil War
