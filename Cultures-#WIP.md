@@ -2,21 +2,20 @@
 
 # Elven Cultures
 
-### Minyar
+## Minyar
 
-* Vanyar
+### Vanyar
 
-### Tatyar
+## Tatyar
 
-* Noldor
+### Noldor
 
-### Nelyar
-
-* Teleri
-* * Falmari
-* * Sindar
-* * Nandor
-* * Laiquendi
+## Nelyar
+### Teleri
+* Falmari
+* Sindar
+* Nandor
+* Laiquendi
 
 # Dwarven Cultures
 
