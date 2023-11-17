@@ -29,14 +29,14 @@
 
 # Special Buildings
 
-### Annúminas
-### Deadman's Dike
-### Amon Sûl
-### The Prancing Pony
-### Bag End
-### Great Smials
-### Nelvorin
-### Caras Celairnen
+###  Annúminas
+###  Deadman's Dike
+###  Amon Sûl
+###  The Prancing Pony
+###  Bag End
+###  Great Smials
+###  Nelvorin
+###  Caras Celairnen
 
 # Duchies
 
