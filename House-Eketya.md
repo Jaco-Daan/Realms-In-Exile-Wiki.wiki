@@ -1,0 +1,5 @@
+# Origin 
+
+Its origin is as the territory of one of Elendil’s great captains and has a long military tradition.<br /><br />Among the earliest families to settle in Eriador (c.SA 1730). Quickly mingled with the local Uialdain.<br /><br />hough already great landholders and the leading family in the Emyn Uial for centuries, were formally granted the duchy title by Elendil in recognition of heroism during the Battle of Dagorlad. Young heir of Eketya (childhood friend of Valandil), too young to go to war, was effectively the first to exercise the title as his father never returned home.<br /><br />The last Lord was of martial character and chose not to marry, accompanying Aranarth into the wild, thereby putting an end to the governate and lordship of Eketya. However, a younger branch of the family (House Ciryon) retained some of their lands in Evendim, and though the line was oft-broken on the male line the house and its traditions survived in the Hills of Evendim into the Fourth Age.
+
+# Family members & associated history
