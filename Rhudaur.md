@@ -1,8 +1,9 @@
 # Title History
+
 # Special Buildings
 
-* Cameth Brin
-* Athaircuile
+### Cameth Brin
+### Athaircuile
 
 # Duchies
 # Region History
