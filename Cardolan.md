@@ -1,23 +1,23 @@
 # Title History
 
 1. Thorondor
-> T.A. 861-936
+> T.A. 746 - 936
 2. Turambar
-> T.A. 936-1001
+> T.A. 768 - 1001
 3. Ciryon
-> T.A. 1001-1079
+> T.A. 840-1079
 4. Tarandil
-> T.A. 1079-1153
+> T.A. 942 - 1153
 5. Calimendil
-> T.A. 1153-1235
+> T.A. 1043 - 1235
 6. Tarcil
-> Victorious claimant of the Cardolani succession crisis due to the support of house Caladir and [Arthedain](https://github.com/Jaco-Daan/realms_in_exile_wiki/wiki/Arthedain). In the continuing feuds among the Cardolani nobility, [Tarcil](https://github.com/Jaco-Daan/realms_in_exile_wiki/wiki/House-Caladir#family-members--associated-history) is poisoned. T.A. 1235-1287
+> Victorious claimant of the Cardolani succession crisis due to the support of house Caladir and [Arthedain](https://github.com/Jaco-Daan/realms_in_exile_wiki/wiki/Arthedain). In the continuing feuds among the Cardolani nobility, [Tarcil](https://github.com/Jaco-Daan/realms_in_exile_wiki/wiki/House-Caladir#family-members--associated-history) is poisoned. T.A. 1101 - 1287
 7. Tarastôr
-> Tarastor of Cardolan, last King thereof. His death brings an end to the direct line of Thorondor and the Kings of Cardolan. His aunt's son takes over the title of 'Prince of Cardolan'.
+> Tarastor of Cardolan, last King thereof. His death brings an end to the direct line of Thorondor and the Kings of Cardolan. His aunt's son takes over the title of 'Prince of Cardolan'.<br /><br />T.A. 1168 - 1300
 8. Tarmacil
-> Prince Tarmacil of Cardolan, first of the Princes of the line of Dol Caladir.
+> Prince Tarmacil of Cardolan, first of the Princes of the line of Dol Caladir.<br /><br />T.A. 1278 - 1368
 9. Osthir
-> Last Prince of Cardolan - his daughter is bethrothed and marries King Araphor.
+> Last Prince of Cardolan - his daughter is bethrothed and marries King Araphor.<br /><br />T.A. 1346 - 1409
 
 # Special Buildings
 
