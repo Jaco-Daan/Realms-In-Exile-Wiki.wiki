@@ -1,11 +1,11 @@
 # Title History
 # Special Buildings
 
-### Barad Girithlin
-### Súthure
-### Argond
-### Tharbad
-### Thalion
+###  Barad Girithlin
+###  Súthure
+###  Argond
+###  Tharbad
+###  Thalion
 
 # Duchies
 
