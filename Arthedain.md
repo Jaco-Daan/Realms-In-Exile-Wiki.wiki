@@ -11,11 +11,11 @@
 6.  Malvegil 
 > His reign saw the first signs of Angmar's appearance.
 7.  Argeleb I 
-> Claimed the Throne of Arnor in 1349, fell in battle against Angmar in T.A. 1356.
+> Claimed the Throne of [Arnor](https://github.com/Jaco-Daan/realms_in_exile_wiki/wiki/Arnor) in 1349, fell in battle against Angmar in T.A. 1356.
 8.  Arveleg I 
 > Held the Weather Hills for many years against Angmar and Rhudaur through careful strategy and use of the Palantir of Amon Sûl.
 9.  Araphor I 
-> The Valiant, who repulsed Angmar and avenged his father's death, second longest reigning king of Arnor (after Valandil).
+> The Valiant, who repulsed Angmar and avenged his father's death, second longest reigning king of [Arnor](https://github.com/Jaco-Daan/realms_in_exile_wiki/wiki/Arnor) (after Valandil).
 10. Argeleb II 
 > Granted the Hobbits leave to settle the Shire - his reign also saw [Cardolan](https://github.com/Jaco-Daan/realms_in_exile_wiki/wiki/Cardolan) depopulated or evacuated to Arthedain.
 11. Arvegil
@@ -62,7 +62,7 @@ The two kingdoms united assailed the borders of Arthedain, and saw great success
 
 ## The Twelve-Year War
 
-The Twelve-Year War was the first major war waged between the successor-states of Arnor after its dissolution and lasted from T.A. 948 to T.A. 960. The exact cause of the war has been lost to time, but the result was Arthedain formally declaring war upon [Cardolan](https://github.com/Jaco-Daan/realms_in_exile_wiki/wiki/Cardolan) and crossing the Baranduin at Sarn Forn, while simultaneously laying siege to Minas Mallost in Tyrn Hadhoth.
+The Twelve-Year War was the first major war waged between the successor-states of [Arnor](https://github.com/Jaco-Daan/realms_in_exile_wiki/wiki/Arnor) after its dissolution and lasted from T.A. 948 to T.A. 960. The exact cause of the war has been lost to time, but the result was Arthedain formally declaring war upon [Cardolan](https://github.com/Jaco-Daan/realms_in_exile_wiki/wiki/Cardolan) and crossing the Baranduin at Sarn Forn, while simultaneously laying siege to Minas Mallost in Tyrn Hadhoth.
 
 During the war, the [Cardolani](https://github.com/Jaco-Daan/realms_in_exile_wiki/wiki/Cardolan) capital of Thalion would see its first sack by triumphant Arthedainian forces. After this event, Rhudaur entered the war, assailing both [Cardolan](https://github.com/Jaco-Daan/realms_in_exile_wiki/wiki/Cardolan) and Arthedain. After over a decade of ruinous warfare, peace would be established by the Treaty of Faelond, with Tyrn Hadhoth ceded to Arthedain and Dyr Maenason to Rhudaur.
 
