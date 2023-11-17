@@ -66,4 +66,4 @@ The Twelve-Year War was the first major war waged between the successor-states o
 
 During the war, the [Cardolani](https://github.com/Jaco-Daan/realms_in_exile_wiki/wiki/Cardolan) capital of Thalion would see its first sack by triumphant Arthedainian forces. After this event, Rhudaur entered the war, assailing both [Cardolan](https://github.com/Jaco-Daan/realms_in_exile_wiki/wiki/Cardolan) and Arthedain. After over a decade of ruinous warfare, peace would be established by the Treaty of Faelond, with Tyrn Hadhoth ceded to Arthedain and Dyr Maenason to Rhudaur.
 
-Despite pretentions and oaths of eternal friendship, war would return to the successor kingdoms in T.A. 1001 during the War of the Restoration.
+Despite pretentions and oaths of eternal friendship, war would return to the successor kingdoms in T.A. 1001 during the [War of the Restoration](https://github.com/Jaco-Daan/realms_in_exile_wiki/wiki/Arthedain#war-of-the-restoration).
