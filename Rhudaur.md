@@ -28,7 +28,10 @@
 > Now abandoned for long centuries, Cameth Brin is little more than a shell. Yet it remains the mightiest of the castles that scatter the hills of [Rhudaur](https://github.com/Jaco-Daan/realms_in_exile_wiki/wiki/Rhudaur) and being built by the Dúnedain  in their prime its walls remain proud and uncrumbling, even if its dark and empty windows give it an evil aspect.
 * Cameth Brin Renewed
 > Once again the ancient tower of Cameth Brin is a centre of power and culture for the Dúnedain of the North, a lynchpin for administration, learning and military might across [Rhudaur](https://github.com/Jaco-Daan/realms_in_exile_wiki/wiki/Rhudaur).
+
 ### Athaircuile
+* Athaircuile - The Tomb of the Ancestors
+> ‘The Tomb of the Ancestors’ was one of the great barrows of northern Eriador. Though less storied than the ancient sites of Tyn Gorthad or Nelvorin, its origins can still be traced as far back as the late Second Age. Its founding burial was likely that of the first Hillmen king, who through conquest and long rule united the local Angmarrim and Daen into one people after years of conflict. Though the hillmen tribes often fought among themselves in the generations after, they still revered the Athaircuile, and later Hillmen kings earned a burial in the barrow’s cavernous sepulchre.
 
 # Duchies
 # Region History
