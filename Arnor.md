@@ -18,6 +18,6 @@ An elite of an elite, the Wardens of Annúminas are the guardians of the city of
 
 
 # **Kingdoms**
-* Arthedain
-* Cardolan
-* Rhudaur
+* [Arthedain](https://github.com/Jaco-Daan/realms_in_exile_wiki/wiki/Arthedain)
+* [Cardolan](https://github.com/Jaco-Daan/realms_in_exile_wiki/wiki/Cardolan)
+* [Rhudaur](https://github.com/Jaco-Daan/realms_in_exile_wiki/wiki/Rhudaur)
