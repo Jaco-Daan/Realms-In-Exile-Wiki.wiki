@@ -1,4 +1,20 @@
 # Title History
+1.  Amlaith | First King of Arthedain. Quarreled with his brothers even long before he ascended the throne, upon his ascension they strove against him, fracturing and destroying the kingdom.
+2.  Beleg | Oversaw the Twelve Year War shortly after his ascension to the throne of Arthedain
+3.  Mallor | During his reign the Dúnedain first encountered the Hobbits.
+4.  Celepharn
+5.  Celebrindor | His reign is remarked as one of remarkable stability, as relations with Cardolan and Rhudaur were good.
+6.  Malvegil | His reign saw the first signs of Angmar's appearance.
+7.  Argeleb I | Claimed the Throne of Arnor in 1349, fell in battle against Angmar in T.A. 1356.
+8.  Arveleg I | Held the Weather Hills for many years against Angmar and Rhudaur through careful strategy and use of the Palantir of Amon Sûl.
+9.  Araphor I | The Valiant, who repulsed Angmar and avenged his father's death, second longest reigning king of Arnor (after Valandil).
+10. Argeleb II | Granted the Hobbits leave to settle the Shire - his reign also saw Cardolan depopulated or evacuated to Arthedain.
+11. Arvegil
+12. Arveleg II | Noted for having nothing of note happen in his reign.
+13. Araval | The Victorious - his reign saw Angmar once more defeated and pushed back, though attempts to resettle Cardolan failed.
+14. Araphant
+15. Arvedui | last king of Arthedain, drowned in the Ice-bay of Forochel.
+
 
 # Special Buildings
 
