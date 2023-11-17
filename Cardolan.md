@@ -22,6 +22,10 @@
 # Special Buildings
 
 ###  Barad Girithlin
+
+* Barad Girithlin
+> The stronghold of House Girithlin, who settled in the lower Baranduin Vale as early as S.A. 1786. In those first years of Eriador Colonisation, before the refounding of Lond Daer or Tharbad, the Baranduin was sometimes used by the numenoreans to reach northern Eriador despite the treacherous and shallow waters, marshes, and rocky fords.<br /><br />To the south of the estuary was a further threat: the diminutive but dangerous folk of Eryn Vorn, who held no love for the Dúnedain. Barad Girithlin was therefore first built as a fortified manor house and waystation, but by the later centuries of the Second Age there had been added a stout-walled octagonal tower of singular design.<br /><br />Even during periods of abandonment it was never truly ruined and provided a robust defensive position when occupied.
+
 ###  Súthure
 ###  Argond
 ###  Tharbad
