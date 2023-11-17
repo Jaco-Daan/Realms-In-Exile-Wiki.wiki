@@ -7,7 +7,7 @@
 
 The Cardolani Civil War, also known as the Cardolani Succession Crisis, was a war fought in the Kingdom of Cardolan upon the ascension of King Tarcil of Cardolan to the throne in T.A. 1235, lasting until 1244. The war was rooted in opposition to the ascension of King Tarcil, who desired to centralize the kingship and curtail the privileges and power of the proud Cardolani nobility. Tarcil was opposed by two factions led by his younger brothers, Turendur and Caldamir. Turendur had the support of the south and coastal regions, whereas Caldamir had the support of the north-east as well as aid from some of the Dunedain lords of Rhudaur.
 
-After six years of indecisive war, Tarcil gained the upper hand by the intervention of Arthedain in support of his rule. The war lasted for 3 more years, with Turendur dying in combat and Caldamir fleeing into Rhudaur, where he was lost to history.
+After six years of indecisive war, Tarcil gained the upper hand by the intervention of [Arthedain](https://github.com/Jaco-Daan/realms_in_exile_wiki/wiki/Arthedain) in support of his rule. The war lasted for 3 more years, with Turendur dying in combat and Caldamir fleeing into Rhudaur, where he was lost to history.
 
 The aftermath would see the rebellious nobility of Cardolan humbled, but also set the seeds of Cardolan's later decline and the end of Tarcil's own dynasty, with his son being the last King of Cardolan.
 
