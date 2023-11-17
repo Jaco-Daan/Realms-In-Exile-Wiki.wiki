@@ -1,7 +1,7 @@
 # Title History
 
 1. Galadhion
-> First King of [Rhudaur](https://github.com/Jaco-Daan/realms_in_exile_wiki/wiki/Rhudaur), Galadhion was known as a vigorous and ambitious king. Galadhion -> Sindarin equivalent of Aldarion. T.A. 745-951
+> First King of [Rhudaur](https://github.com/Jaco-Daan/realms_in_exile_wiki/wiki/Rhudaur), Galadhion was known as a vigorous and ambitious king. Galadhion -> Sindarin equivalent of Aldarion.<br /><br />T.A. 745-951
 2. Orodreth
 > T.A. 882-988
 3. Elenthorn
