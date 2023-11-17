@@ -30,6 +30,14 @@
 # Special Buildings
 
 ###  Annúminas
+
+* Annúminas - The glittering capital of [Arnor](https://github.com/Jaco-Daan/realms_in_exile_wiki/wiki/Arnor), and mightiest of Elendil's great works.
+> Fair Annúminas, the Tower of the West, built by Elendil to be the capital of his Realm in Exile.<br /><br />The greatest of his great works, Annúminas was built as a memory of lost Andúnië in Númenor. Its tall walls, tiered streets and proud towers were built of pale stone that caught the sunset, and the city was set upon the shore of Lake Nennuial like an amber gem in a brooch of sapphire. In the great dome of the Elerrínarondo, chief of the many halls and seat of the king, was kept the Palantír of Annúminas.<br /><br />Annúminas was built in a province already well-populated after a centuries of numenorean settlement, and in places the winding streets of its lower levels revealed traces of the earlier villages that it supplanted and amalgamated. But its upper levels, halls and great boulevards were a masterpiece of Númenórean planning and architecture rivalling any other city in Middle-Earth, even those founded before the Downfall.
+* Ruins of Annúminas
+> 
+* Annúminas Renewed
+> A dream long hoped for - Annúminas renewed. Mounds of grass and fallen stone have been cleared away to reveal unshakable numenorean foundations. Upon these new halls and towers have been raised - not with quite the same skill and elegance as in the time of Elendil, perhaps, but glorious nonetheless.<br /><br />The jewel of the North Kingdom once again shines as a symbol of the noble history - and miraculous renewal - of the Dúnedain .
+
 ###  Deadman's Dike
 ###  Amon Sûl
 ###  The Prancing Pony
