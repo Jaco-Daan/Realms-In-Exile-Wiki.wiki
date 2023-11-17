@@ -1,7 +1,31 @@
 # Title History
+
 # Special Buildings
+
+* Annúminas
+* Deadman's Dike
+* Amon Sûl
+* The Prancing Pony
+* Bag End
+* Great Smials
+* Nelvorin
+* Caras Celairnen
+
 # Duchies
+
+* Tarmea
+* Eketya
+* Nan Turath
+* Emyn Sul
+* Sarn Athrad
+* Hyarromenya
+* Siragale
+* Norinanya
+* Rammas Forn
+* The Shire
+
 # Region History
+
 ## War of the Restoration
 
 The War of the Restoration, also known as the Great Campaign in Rhudaur, was a war beginning in late T.A. 1001. The war's outbreak was predated by the alliance formed between the newly ascended King Cirion of Cardolan and the warrior-king Elenthorn of Rhudaur.
