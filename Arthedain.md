@@ -1,31 +1,34 @@
 # Title History
 1.  Amlaith 
-> First King of Arthedain. Quarreled with his brothers even long before he ascended the throne, upon his ascension they strove against him, fracturing and destroying the kingdom.
+> First King of Arthedain. Quarreled with his brothers even long before he ascended the throne, upon his ascension they strove against him, fracturing and destroying the kingdom.<br /><br />T.A. 726 - 946
 2.  Beleg 
-> Oversaw the Twelve Year War shortly after his ascension to the throne of Arthedain
+> Oversaw the Twelve Year War shortly after his ascension to the throne of Arthedain<br /><br />T.A. 811 - 1029
 3.  Mallor 
-> During his reign the Dúnedain first encountered the Hobbits.
+> During his reign the Dúnedain first encountered the Hobbits.<br /><br />T.A. 895 - 1110
 4.  Celepharn
+> T.A. 979 - 1191
 5.  Celebrindor 
-> His reign is remarked as one of remarkable stability, as relations with [Cardolan](https://github.com/Jaco-Daan/realms_in_exile_wiki/wiki/Cardolan) and [Rhudaur](https://github.com/Jaco-Daan/realms_in_exile_wiki/wiki/Rhudaur) were good.
+> His reign is remarked as one of remarkable stability, as relations with [Cardolan](https://github.com/Jaco-Daan/realms_in_exile_wiki/wiki/Cardolan) and [Rhudaur](https://github.com/Jaco-Daan/realms_in_exile_wiki/wiki/Rhudaur) were good.<br /><br />T.A. 1062 - 1272
 6.  Malvegil 
-> His reign saw the first signs of Angmar's appearance.
+> His reign saw the first signs of Angmar's appearance.<br /><br />T.A. 1144 - 1349
 7.  Argeleb I 
-> Claimed the Throne of [Arnor](https://github.com/Jaco-Daan/realms_in_exile_wiki/wiki/Arnor) in 1349, fell in battle against Angmar in T.A. 1356.
+> Claimed the Throne of [Arnor](https://github.com/Jaco-Daan/realms_in_exile_wiki/wiki/Arnor) in 1349, fell in battle against Angmar in T.A. 1356.<br /><br />T.A. 1226 - 1356
 8.  Arveleg I 
-> Held the Weather Hills for many years against Angmar and [Rhudaur](https://github.com/Jaco-Daan/realms_in_exile_wiki/wiki/Rhudaur) through careful strategy and use of the Palantir of Amon Sûl.
+> Held the Weather Hills for many years against Angmar and [Rhudaur](https://github.com/Jaco-Daan/realms_in_exile_wiki/wiki/Rhudaur) through careful strategy and use of the Palantir of Amon Sûl.<br /><br />T.A. 1309 - 1409
 9.  Araphor I 
-> The Valiant, who repulsed Angmar and avenged his father's death, second longest reigning king of [Arnor](https://github.com/Jaco-Daan/realms_in_exile_wiki/wiki/Arnor) (after Valandil).
+> The Valiant, who repulsed Angmar and avenged his father's death, second longest reigning king of [Arnor](https://github.com/Jaco-Daan/realms_in_exile_wiki/wiki/Arnor) (after Valandil).<br /><br />T.A. 1391 - 1589
 10. Argeleb II 
-> Granted the Hobbits leave to settle the Shire - his reign also saw [Cardolan](https://github.com/Jaco-Daan/realms_in_exile_wiki/wiki/Cardolan) depopulated or evacuated to Arthedain.
+> Granted the Hobbits leave to settle the Shire - his reign also saw [Cardolan](https://github.com/Jaco-Daan/realms_in_exile_wiki/wiki/Cardolan) depopulated or evacuated to Arthedain.<br /><br />T.A. 1473 - 1670
 11. Arvegil
+> T.A. 1553 - 1743
 12. Arveleg II 
-> Noted for having nothing of note happen in his reign.
+> Noted for having nothing of note happen in his reign.<br /><br />T.A. 1633 - 1813
 13. Araval 
-> The Victorious - his reign saw Angmar once more defeated and pushed back, though attempts to resettle [Cardolan](https://github.com/Jaco-Daan/realms_in_exile_wiki/wiki/Cardolan) failed.
+> The Victorious - his reign saw Angmar once more defeated and pushed back, though attempts to resettle [Cardolan](https://github.com/Jaco-Daan/realms_in_exile_wiki/wiki/Cardolan) failed.<br /><br />T.A. 1711 - 1891
 14. Araphant
+> T.A. 1789 - 1964
 15. Arvedui 
-> Last king of Arthedain, drowned in the Ice-bay of Forochel.
+> Last king of Arthedain, drowned in the Ice-bay of Forochel.<br /><br />T.A. 1864 - 1975
 
 # Special Buildings
 
