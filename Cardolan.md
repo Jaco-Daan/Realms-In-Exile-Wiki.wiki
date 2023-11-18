@@ -11,7 +11,7 @@
 5. Calimendil
 > T.A. 1043 - 1235
 6. Tarcil
-> Victorious claimant of the Cardolani succession crisis due to the support of house Caladir and [Arthedain](https://github.com/Jaco-Daan/realms_in_exile_wiki/wiki/Arthedain). In the continuing feuds among the Cardolani nobility, [Tarcil](https://github.com/Jaco-Daan/realms_in_exile_wiki/wiki/House-Caladir#family-members--associated-history) is poisoned.<br /><br />T.A. 1101 - 1287
+> Victorious claimant of the Cardolani succession crisis due to the support of house Caladir and [Arthedain](https://github.com/Jaco-Daan/realms_in_exile_wiki/wiki/Arthedain). In the continuing feuds among the Cardolani nobility, [Tarcil](https://github.com/Jaco-Daan/realms_in_exile_wiki/wiki/Dynasty-Caladir-%23WIP) is poisoned.<br /><br />T.A. 1101 - 1287
 7. Tarastôr
 > Tarastor of Cardolan, last King thereof. His death brings an end to the direct line of Thorondor and the Kings of Cardolan. His aunt's son takes over the title of 'Prince of Cardolan'.<br /><br />T.A. 1168 - 1300
 8. Tarmacil
