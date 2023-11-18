@@ -18,4 +18,4 @@ The Nandor Elves are those of the third clan of the Great Journey that remained 
 | Heritage | Lomiquendi Heritage |
 | Martial Custom | Martial: Equal |
 | Language | Sindarin Language |
-| Aesthetics | nandor Aesthetics |
+| Aesthetics | Nandor Aesthetics |
