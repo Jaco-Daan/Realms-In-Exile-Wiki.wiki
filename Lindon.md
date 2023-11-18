@@ -7,7 +7,7 @@
 
 # Kingdoms
 
-* Harlindon
-* Forlindon
-* Mithlond
-* Sirgala
+* [Harlindon](https://github.com/Jaco-Daan/realms_in_exile_wiki/wiki/Harlindon)
+* [Forlindon](https://github.com/Jaco-Daan/realms_in_exile_wiki/wiki/Forlindon)
+* [Mithlond](https://github.com/Jaco-Daan/realms_in_exile_wiki/wiki/Mithlond)
+* [Sirgala](https://github.com/Jaco-Daan/realms_in_exile_wiki/wiki/Sirgala)
