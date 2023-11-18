@@ -29,69 +29,69 @@
 ### Galadhrim Men-at-Arms
 
 * Galadhrim Warriors
-> Warriors of Lothlorien, the Galadhrim are sworn to fight for their Lord and Lady.
+> Warriors of Lothlorien, the Galadhrim are sworn to fight for their Lord and Lady.<br /><br />Size: 40<br />Damage: 60<br />Toughness: 60<br />Pursuit: 0<br />Screen: 10<br />Counters: Pikemen
 * Knights of Amroth
-> Knights sworn of old to the Kings of Lothlorien, though never many, they ride fine steeds into battle.
+> Knights sworn of old to the Kings of Lothlorien, though never many, they ride fine steeds into battle.<br /><br />Size: 25<br />Damage: 120<br />Toughness: 75<br />Pursuit: 20<br />Screen: 0<br />Counters: Skirmishers, Archers
 * Galadhrim Wardens
-> The Wardens patrol the borders of Lorien, on ground and from tree-top.
+> The Wardens patrol the borders of Lorien, on ground and from tree-top.<br /><br />Size: 60<br />Damage: 21<br />Toughness: 36<br />Pursuit: 10<br />Screen: 16<br />Counters: Skirmishers, Heavy Infantry
 * Galadhrim Archers
-> While all Elves are adept at the use of a bow, these archers are hand-picked from among the Galadhrim for their exceptional skill.
+> While all Elves are adept at the use of a bow, these archers are hand-picked from among the Galadhrim for their exceptional skill.<br /><br />Size: 40<br />Damage: 60<br />Toughness: 45<br />Pursuit: 30<br />Screen: 0<br />Counters: Skirmishers, Monster, Light Cavalry, Heavy Cavalry
 * Galadhrim Sentinels
-> Armed with pikes and well-armored, the sentinels form a potent defense against all who would menace Lorien.
+> Armed with pikes and well-armored, the sentinels form a potent defense against all who would menace Lorien.<br /><br />Size: 40<br />Damage: 50<br />Toughness: 75<br />Pursuit: 0<br />Screen: 15<br />Counters: Pikemen, Light Cavalry, Heavy Cavalry
 
 ### Lasgalendrim Men-at-Arms
 
 * Gilded Guard
-> Heavily armored and bearing great spears, the Gilded Guard is known as the most durable force in the Greenwood.
+> Heavily armored and bearing great spears, the Gilded Guard is known as the most durable force in the Greenwood.<br /><br />Size: 40<br />Damage: 45<br />Toughness: 65<br />Pursuit: 0<br />Screen: 15<br />Counters: Light Cavalry, Heavy Cavalry
 * Greenwood Swordsmen
-> Bearing finely wrought armor with the appearence of lacquered wood, the swordsmen of Greenwood advance in formation, slicing down their foes.
+> Bearing finely wrought armor with the appearence of lacquered wood, the swordsmen of Greenwood advance in formation, slicing down their foes.<br /><br />Size: 50<br />Damage: 52<br />Toughness: 35<br />Pursuit: 0<br />Screen: 10<br />Counters: Pikemen
 * Greenwood Archers
-> Bearing finely wrought armor with the appearence of lacquered wood, the archers of Greenwood strike their foes from afar.
+> Bearing finely wrought armor with the appearence of lacquered wood, the archers of Greenwood strike their foes from afar.<br /><br />Size: 50<br />Damage: 60<br />Toughness: 30<br />Pursuit: 25<br />Screen: 0<br />Counters: Skirmishers
 * Silvan Rangers
-> Pulled from the Silvan natives of Greenwood, these rangers are adept at stalking the forest unseen and keeping watch on its borders.
+> Pulled from the Silvan natives of Greenwood, these rangers are adept at stalking the forest unseen and keeping watch on its borders.<br /><br />Size: 75<br />Damage: 15<br />Toughness: 32<br />Pursuit: 15<br />Screen: 15<br />Counters: Skirmishers
 * Royal Elk Riders
-> The personal retinue of the Elvenking, the Elk Riders are known for their noble, yet dangerous, mounts, which they seem to move as one with.
+> The personal retinue of the Elvenking, the Elk Riders are known for their noble, yet dangerous, mounts, which they seem to move as one with.<br /><br />Size: 30<br />Damage: 135<br />Toughness: 50<br />Pursuit: 30<br />Screen: 30<br />Counters: Skirmishers, Heavy Infantry, Archers, Light Cavalry
 * Theladagnyr
-> Wielding double-bladed staffs, the Theladagnyr are the special force deployed against all sort of terrible beast - wolves, spiders, or drakes.
+> Wielding double-bladed staffs, the Theladagnyr are the special force deployed against all sort of terrible beast - wolves, spiders, or drakes.<br /><br />Size: 40<br />Damage: 50<br />Toughnes: 70<br />Pursuit: 25<br />Screen: 0<br />Counters: Monster, Heavy Cavalry
 
 ### Penni Men-at-Arms
 
 * Nelyarin Bowmen
-> Steeped in the traditions of their forefathers, the Nelyar and their heirs are adept wielders of the bow.
+> Steeped in the traditions of their forefathers, the Nelyar and their heirs are adept wielders of the bow.<br /><br />Size: 80<br />Damage: 44<br />Toughness: 15<br />Pursuit: 30<br />Screen: 0<br />Counters: Skirmishers
 * Nelyarin Swordsmen
-> Though the sword is not the traditional weapon of the Nelyar, even they have adapted to its use.
+> Though the sword is not the traditional weapon of the Nelyar, even they have adapted to its use.<br /><br />Size: 60<br />Damage: 32<br />Toughness 40<br />Pursuit: 0<br />Screen: 15<br />Counters: Pikemen
 * Nelyarin Pikemen
-> Steeped in the traditions of their forefathers, the Nelyar and their heirs are adept wielders of the pike.
+> Steeped in the traditions of their forefathers, the Nelyar and their heirs are adept wielders of the pike.<br /><br />Size: 60<br />Damage: 30<br />Toughness: 40<br />Pursuit: 0<br />Screen: 10<br />Counters: Light Cavalry, Heavy Cavalry
 * Nelornieth Watch
 > Guardians of the realm of Nelornieth, the Watch keeps a wary eye on all who dwell beyond it.
 * Neldoreth Borderwardens
-> Guardians of their realm, it is the Borderwardens who ensure the safety of their kin within.
+> Guardians of their realm, it is the Borderwardens who ensure the safety of their kin within.<br /><br />Size: 30<br />Damage: 160<br />Toughness: 40<br />Pursuit: 50<br />Screen: 100<br />Counters: Skirmishers, Monster, Heavy Infantry
 * Nuïnevari
-> Nuïnevari, 'Spirits of the River', refer to the lesser Fay who dwelled in Middle-earth. These specific Nuïnevari have made a pact with the local Elves, living with them and helping them defend their realm.
+> Nuïnevari, 'Spirits of the River', refer to the lesser Fay who dwelled in Middle-earth. These specific Nuïnevari have made a pact with the local Elves, living with them and helping them defend their realm.<br /><br />Size: 10<br />Damage: 380<br />Toughness: 220<br />Pursuit: 30<br />Screen: 30<br />Counters: Archers, Skirmishers, Pikemen, Heavy Infantry
 
 ### Cuind Men-at-Arms
 
 * Tatyarin Harriers
-> Adapting to the dense forests and jungles of the South, these Tatyar wield thin, deadly javelins with unerring accuracy.
+> Adapting to the dense forests and jungles of the South, these Tatyar wield thin, deadly javelins with unerring accuracy.<br /><br />Size: 80<br />Damage: 20<br />Toughness: 25<br />Pursuit: 10<br />Screen: 15<br />Counters: Heavy Infantry
 * Tatyarin Rangers
-> These masters of the bow combine their Tatyarin heritage with new tactics more fitting in their dense environment.
+> These masters of the bow combine their Tatyarin heritage with new tactics more fitting in their dense environment.<br /><br />Size: 80<br />Damage: 50<br />Toughness: 20<br />Pursuit: 30<br />Screen: 15<br />Counters: Skirmishers, Light Cavalry
 * Tatyarin Guardians
-> These masterful swordsmen are a force to be reckoned with, training for centuries to be the last line of defence of their hidden refuges.
+> These masterful swordsmen are a force to be reckoned with, training for centuries to be the last line of defence of their hidden refuges.<br /><br />Size: 50<br />Damage: 40<br />Toughness: 60<br />Pursuit: 5<br />Screen: 10<br />Counters: Pikemen, Heavy Cavalry
 * Cuind Wanderers
-> The Cuind Tribe of Avari have always been travelers at heart, in the distant past crossing the length of Middle-earth to take up residence in the forests and jungles of the South. These intrepid elves now put the weight of their experience to the test to protect their people.
+> The Cuind Tribe of Avari have always been travelers at heart, in the distant past crossing the length of Middle-earth to take up residence in the forests and jungles of the South. These intrepid elves now put the weight of their experience to the test to protect their people.<br /><br />Size: 20<br />Damage: 120<br />Toughness: 60<br />Pursuit: 100<br />Screen: 20<br />Counters: Archers, Monster
 
 ### Sirrandrai Men-at-Arms
 
 * Sîrrandrai Defenders
-> These stealthy skirmishers stalk the forests and hills, watching for any who break the peace of the elves.
+> These stealthy skirmishers stalk the forests and hills, watching for any who break the peace of the elves.<br /><br />Size: 80<br />Damage: 16<br />Toughness: 24<br />Pursuit: 10<br />Screen: 16<br />Counters: Heavy Infantry
 * Sîrrandrai Sentinels
-> Eagle-eyed archers, few can hope to survive volleys of their arrows and fewer still would dare to twice.
+> Eagle-eyed archers, few can hope to survive volleys of their arrows and fewer still would dare to twice.<br /><br />Size: 60<br />Damage: 45<br />Toughness: 25<br />Pursuit: 30<br />Screen: 0<br />Counters: Skirmishers, Light Cavalry
 * Sîrrandrai Veterans
-> The few survivors of the Last Alliance and their chosen students, these heavily armoured warriors are the prefect examples of elven might.
+> The few survivors of the Last Alliance and their chosen students, these heavily armoured warriors are the prefect examples of elven might.<br /><br />Size: 60<br />Damage: 60<br />Toughness: 80<br />Pursuit: 10<br />Screen: 30<br />Counters: Pikemen, Monster
 * Sîrrandrai Riders
-> In the wake of the destruction of much of the forests of Eriador, these Sîrrandrai have taken to mounted combat, riding swift steeds into the flanks of their enemies.
+> In the wake of the destruction of much of the forests of Eriador, these Sîrrandrai have taken to mounted combat, riding swift steeds into the flanks of their enemies.<br /><br />Size: 40<br />Damage: 80<br />Toughness: 80<br />Pursuit: 100<br />Screen: 30<br />Counters: Archers
 * Wardens of Sîrgala
-> The greatest guardians of all Sîrgala, these elite pikemen have broken before no foe, nor shall they while the Light of the Elves still shines in Middle-earth.
+> The greatest guardians of all Sîrgala, these elite pikemen have broken before no foe, nor shall they while the Light of the Elves still shines in Middle-earth.<br /><br />Size: 40<br />Damage: 60<br />Toughness: 120<br />Pursuit: 0<br />Screen: 10<br />Counters: Light Cavalry, Heavy Cavalry
 
 ### Laiquendi Men-at-Arms
 
