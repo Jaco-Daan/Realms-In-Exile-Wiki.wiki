@@ -28,13 +28,10 @@
 
 ### 3rd Generation
 
-* Sindar
-> The Sindar Elves are those of the third clan of the Great Journey that remained in Beleriand with their king Elwë (Elu Thingol). There they built Menegroth, and were the most advanced of the Elves of Middle-Earth until the return of the Noldor Elves. Their language, Sindarin, became the elvish lingua franca of Beleriand after Elu Thingol banned the use of Quenya in his lands. After the fall of Menegroth and the end of the First Age, the Sindar dispersed without a king, with some becoming kings in their own right - Amdír of Lorien and Oropher of the Greenwood are examples of these.
-* Falathrim
->The Elves of the Falas, or havens, the Falathrim are those Elves, primarily of Sindarin heritage, who have since ancient days followed Cirdan the Shipwright. The greatest mariners among the Elves of Middle-Earth, the Falathrim have never been very numerous compared with the others they have dwelled amongst, but are hardy and loyal, calm and slow to anger or judgement. They forgive easily, but do not forget, taking the tides and storms of the world as they come, finding joy where they might.<br /><br />So long as a ship is needed to sail to the West, the Falathrim are not truly gone, but live on in the spirit of the shipbuilders.
-* Nandor
-> The Nandor Elves are those of the third clan of the Great Journey that remained in the Vales of the Anduin, refusing to move beyond the Misty Mountains. In the later Years of the Trees, some of these Nandor chose to migrate westward. A portion of these chose to settle in Eriador (becoming the ancestors of the Sîrrandrai), while the rest made it to Beleriand itself, becoming the Laiquendi.<br /><br />In the second age, those Nandor who remained in the Anduin Vale melded with the Sindar Elves under Amdir, becoming the Galadrim Elves.
-* Penni
+* [Sindar](https://github.com/Jaco-Daan/Realms-In-Exile-Wiki/wiki/Sindar)
+* [Falathrim](https://github.com/Jaco-Daan/Realms-In-Exile-Wiki/wiki/Falathrim)
+* [Nandor](https://github.com/Jaco-Daan/Realms-In-Exile-Wiki/wiki/Nandor)
+* [Penni](https://github.com/Jaco-Daan/Realms-In-Exile-Wiki/wiki/Penni)
 
 ### 4th Generation
 
