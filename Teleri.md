@@ -15,7 +15,7 @@ The Teleri Elves, also known as the Falmari Elves, are those of the Teleri clan 
 
 | Cultural Pillar | Type |
 | ------------- | ------------- |
-| Heritage | Quendi Heritage |
+| Heritage | Calaquendi Heritage |
 | Martial Custom | Martial: Equal |
 | Language | Quenya Language |
-| Aesthetics | Minyar Aesthetics |
+| Aesthetics | Teleri Aesthetics |
