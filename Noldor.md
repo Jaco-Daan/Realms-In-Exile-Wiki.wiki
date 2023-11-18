@@ -4,6 +4,14 @@ The Noldor Elves are the second clan of the elves that completed the Great Journ
 
 ### Traditions
 
+| Tradition | Description |
+| ------------- | ------------- |
+| Content Cell | Content Cell |
+| Content Cell | Content Cell |
+| Content Cell | Content Cell |
+| Content Cell | Content Cell |
+| Content Cell | Content Cell |
+
 ### Cultural Pillars
 
 | Cultural Pillar | Type |
