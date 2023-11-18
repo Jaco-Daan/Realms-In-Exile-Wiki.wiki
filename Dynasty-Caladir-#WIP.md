@@ -3,12 +3,12 @@ Greatest of the houses of [Cardolan](https://github.com/Jaco-Daan/realms_in_exil
 
 Smarting, Calatar decided to return to the colonies in the future lands of [Cardolan](https://github.com/Jaco-Daan/realms_in_exile_wiki/wiki/Cardolan). Using his wife's local connections and his own considerable wealth, he built a palatial complex in Argond, and swiftly established himself as the pre-eminent colonial lord of the region which would one day bear his houses name, Dol Caladir.
 
-In time house Caladir became a kingmaker in colonial and then Arnorian politics, their allegiance vital to the control of [Cardolan](https://github.com/Jaco-Daan/realms_in_exile_wiki/wiki/Cardolan). King Valandil of Arnor's queen, Finduilas, came from house Caladir, and the line would become the Princes of Cardolan after the death of King Tarantor of Cardolan.
+In time house Caladir became a kingmaker in colonial and then Arnorian politics, their allegiance vital to the control of [Cardolan](https://github.com/Jaco-Daan/realms_in_exile_wiki/wiki/Cardolan). King Valandil of [Arnor](https://github.com/Jaco-Daan/realms_in_exile_wiki/wiki/Arnor)'s queen, Finduilas, came from house Caladir, and the line would become the Princes of Cardolan after the death of King [Tarastôr](https://github.com/Jaco-Daan/realms_in_exile_wiki/wiki/Cardolan#title-history) of Cardolan.
 
 # Family members & associated history
 
 1.  Calatar
-> Calatar, founder of house Caladir. Falling in love with a local woman in his travels, Calatar marries her and returns to Numenor. In S.A. 2335, After the ridicule and humiliation of the Numenorean court, Calatar returns to middle-earth and founds Argond.
+> Calatar, founder of house Caladir. Falling in love with a local woman in his travels, Calatar marries her and returns to Numenor. In S.A. 2335, After the ridicule and humiliation of the Numenorean court, Calatar returns to middle-earth and founds [Argond](https://github.com/Jaco-Daan/realms_in_exile_wiki/wiki/Cardolan#special-buildings).
 2.  Calion
 > Born early in his father's life, comparably, due to his mother's Eriadorim nature.
 3.  Minadir
@@ -33,7 +33,7 @@ In time house Caladir became a kingmaker in colonial and then Arnorian politics,
 19. Laurendur
 > Brother-in-law of Valandil, brother of Finduilas.
 20. Finduilas
-> Finduilas of Arnor, Queen of Valandil.
+> Finduilas of [Arnor](https://github.com/Jaco-Daan/realms_in_exile_wiki/wiki/Arnor), Queen of Valandil.
 21. Turwen
 22. Calion
 23. Indil
