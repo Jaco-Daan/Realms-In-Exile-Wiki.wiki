@@ -4,10 +4,10 @@
 * [Sindar MaA](https://github.com/Jaco-Daan/realms_in_exile_wiki/wiki/Men%E2%80%90at%E2%80%90Arms-%23WIP#sindar-men-at-arms)
 * [Galadhrim MaA](https://github.com/Jaco-Daan/realms_in_exile_wiki/wiki/Men%E2%80%90at%E2%80%90Arms-%23WIP#galadhrim-men-at-arms)
 * [Lasgalendrim MaA](https://github.com/Jaco-Daan/realms_in_exile_wiki/wiki/Men%E2%80%90at%E2%80%90Arms-%23WIP#lasgalendrim-men-at-arms)
-*
-* 
-*
-* 
+* [Penni MaA](https://github.com/Jaco-Daan/realms_in_exile_wiki/wiki/Men%E2%80%90at%E2%80%90Arms-%23WIP#penni-men-at-arms)
+* [Cuind](https://github.com/Jaco-Daan/realms_in_exile_wiki/wiki/Men%E2%80%90at%E2%80%90Arms-%23WIP#cuind-men-at-arms)
+* [Sirrandrai](https://github.com/Jaco-Daan/realms_in_exile_wiki/wiki/Men%E2%80%90at%E2%80%90Arms-%23WIP#sirrandrai-men-at-arms)
+* [Laiquendi](https://github.com/Jaco-Daan/realms_in_exile_wiki/wiki/Men%E2%80%90at%E2%80%90Arms-%23WIP#laiquendi-men-at-arms)
 *
 *  
 *
