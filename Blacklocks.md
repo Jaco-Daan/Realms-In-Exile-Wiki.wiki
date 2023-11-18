@@ -6,10 +6,12 @@ The House of Dwarves descended from Thrár the Proud, the Blacklocks awoke and m
 
 | Tradition | Description |
 | ------------- | ------------- |
-| Content Cell | Content Cell |
-| Content Cell | Content Cell |
-| Content Cell | Content Cell |
-| Content Cell | Content Cell |
+| Industrious | Gain **25 Development Growth** when a **Building** is constructed (up to once a year)<br /><br />_All Blacklocks Characters:_<br />**Stress** Gain: +15%<br />**Building** Construction Time: -15% |
+| Diasporic | Content Cell |
+| Warrior Culture | Content Cell |
+| Legendary Artisans | CArtisans and Smiths are incredibly gited<br /><br />_All Blacklocks Counties:_<br />**Building** Construction Cost: -20% |
+| By the Sword | Content Cell |
+| Mountain Homes | The **Quarrues** line of **Buildings** have additional bonuses in **Counties** of this **Culture**<br />Gain **Prestige** when completing **Buildings** in **Holdings** with either **Mountains** or **Desert Mountain Terrain**<br />Increased **Hunt Success Chance** in _Mountain_ and _Desert Mountains_<br /><br />_All Blacklocks Characters:_<br />_Mountains_ **Danger**: -42<br />_Desert Mountains_ **Danger**: -42<br /><br />_All Blacklocks Counties:_<br />**Development** Growth in Mountains (**Terrain**): +20%<br />**Development** Growth in Desert Mountains (**Terrain**): +35%<br /><br />_All Blacklocks Holdings:_<br />**Building** Construction Cost in Mountains: -10%<br />**Holding** Construction Cost in Mountains: -10%<br />**Building** Construction Cost in Desert Mountains: -10%<br />**Holding** Construction Cost in Desert Mountains: -10%<br /> |
 
 ### Cultural Pillars
 
