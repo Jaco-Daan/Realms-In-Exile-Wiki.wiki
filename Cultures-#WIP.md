@@ -16,20 +16,15 @@
 ### 1st Generation
 
 * [Minyar](https://github.com/Jaco-Daan/Realms-In-Exile-Wiki/wiki/Minyar)
-* Tatyar
-> The Tatyar were the second Clan of the elves of Cuiviénen before the Great March. The Clan-name, meaning 'Seconds' was derived from the name of the father of the Clan, Tata 'Two', the second Elf-father to awake at Cuiviénen.<br /><br />The Tatyar were 56 in number out of the original 144 Elves who awoke at Cuiviénen. Half of them followed Finwë in the March and became the Noldor Elves and half of them stayed back with Morwë and Nurwë.
-* Nelyar
-> The Nelyar were the third Clan of the elves of Cuiviénen before the Great March. The Clan-name, meaning 'Thirds' was derived from the name of the father of the Clan, Enel 'Three', the third Elf-father to awoke at Cuiviénen.<br /><br />The Nelyar were the largest clan, being 74/144 of the population. Of those, 46/74 followed Elwë to the West and became the Teleri, while 28/74 stayed back with Morwë and Nurwë.
+* [Tatyar](https://github.com/Jaco-Daan/Realms-In-Exile-Wiki/wiki/Tatyar)
+* [Nelyar](https://github.com/Jaco-Daan/Realms-In-Exile-Wiki/wiki/Nelyar)
 
 ### 2nd Generation
 
-* Vanyar
-> The Vanyar are the first clan of the elves that completed the Great Journey and came to Valinor, led by Ingwë, who was made their king and afterwards crowned High-King of all the eldar. They were the smallest of the 3 clans, and most adoring of the Ainur. They participated in the War of Wrath, but otherwise have remained in their elven city of Valimar in the bliss of Aman.
-* Noldor
-> The Noldor Elves are the second clan of the elves that completed the Great Journey and came to Valinor, led by Finwë Ñoldóran, who they took as their king. There they established their capitol of Tirion upon Tuna and learned many things at the feet of the Powers, and most of all Aule. The greatest craftsmen, loremasters, and warriors of the Eldar, the Noldor Elves story is tragic and valorous in equal measure, but their deeds shall endure forever in song, until the last days of Arda.<br /><br />Those of the Noldor elves who returned to Middle-Earth were known as the Elven Exiles, since they had gone into exile from Valinor and had the Ban of the Valar fall upon them. Yet if not for the valour of the Noldor, it is likely the iron crown of Morgoth would have ruled over all of Middle-Earth. The elven exiles predominantly adopted Sindarin names and speech, since they learned it far more swiftly than the Sindar Elves did Quenya, and absorbed large amounts of the Sindar of Beleriand into their people<br /><br />Under High-King Erenion Gil-galad, the Noldor of Middle-earth would reach the apex of their power and prosperity, before slowly dwindling throughout the Third Age.
-* Teleri
->The Teleri Elves, also known as the Falmari Elves, are those of the Teleri clan who completed Great Journey and came to Valinor. In ancient times they named themselves Lindar, or "Singers", because they were known for their fair voice. They are first and foremost a people of the sea, mariners of great renown.
-* Avari
+* [Vanyar](https://github.com/Jaco-Daan/Realms-In-Exile-Wiki/wiki/Vanyar)
+* [Noldor](https://github.com/Jaco-Daan/Realms-In-Exile-Wiki/wiki/Noldor)
+* [Teleri](https://github.com/Jaco-Daan/Realms-In-Exile-Wiki/wiki/Teleri)
+* [Avari](https://github.com/Jaco-Daan/Realms-In-Exile-Wiki/wiki/Avari)
 
 ### 3rd Generation
 
