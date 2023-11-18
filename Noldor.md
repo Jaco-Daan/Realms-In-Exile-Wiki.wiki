@@ -6,11 +6,11 @@ The Noldor Elves are the second clan of the elves that completed the Great Journ
 
 | Tradition | Description |
 | ------------- | ------------- |
-| Content Cell | Content Cell |
-| Content Cell | Content Cell |
-| Content Cell | Content Cell |
-| Content Cell | Content Cell |
-| Content Cell | Content Cell |
+| Legendary Artisans | Artisans and Smiths are incredibly gifted<br /><br />_All Noldor Counties:_<br />**Building** Construction Cost: -20% |
+| Industrious | Gain **25 Development Growth** when a **Building** is constructed (up to once aa year)<br /><br />_All Noldor Characters:_<br />**Stress** Gain: +15%<br />**Building** Construction Time: -15% |
+| Metalworkers | The **Royal Armories** line of **Buildings** have additional bonuses in **Counties** of this **Culture**<br />The **Crown Smithies** line of **Buildings** have additional bonuses in **Counties** of this **Culture**<br /><br />_All Noldor Characters_<br />**Army** Gold Maintenace: +5%<br />ARmy **Toughness**: +5% |
+| Martial Admiration | The **Martial Education Traits** are more valued<br />The _Bumbling Squire_, _Confident Knight_, _Formidable banneret_ and _Famous Champion_ **Traits** are more valued<br />The _Aspiring Blademaster **Traits** have additional bonuses<br />The _Craven_ and _Content_ **Traits** are looked down upon<br />**Knights are slightly more prone to injury during **Battles**<br />May challenge **Rivals** to **Single Combat**, inflicting **Stress** if you win<br /><br />_All Noldor Characters:_<br />Injury Resistance (**Prowess**): +5<br />Number of **Knights**: +2<br />**Accolade Glory** Gain: +10 |
+| Miners | Can initiate _Mining Expedition_ **Activities**<br /><br />_All Noldor Characters:_<br />**Holding Taxes** in Hills: +5%<br />**Holding Taxes** in Mountains: +5%<br />**Holding Taxes** in Desert Mountains: +5%<br />**Holding Taxes** in Subterranean: +5% |
 
 ### Cultural Pillars
 
