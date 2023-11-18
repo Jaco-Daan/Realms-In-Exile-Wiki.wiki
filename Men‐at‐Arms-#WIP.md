@@ -18,9 +18,9 @@
 ### Sindar Men-at-Arms
 
 * Sindar Nobility
-> The nobility of the Sindar are less war-tested than the Ñoldor, but are still capable of valor when roused.
+> The nobility of the Sindar are less war-tested than the Ñoldor, but are still capable of valor when roused.<br /><br />Size: 20<br />Damage: 175<br />Toughness: 100<br />Pursuit: 40<br />Screen: 40<br />Counters: Skirmishers, Archers
 * Hîr-Hathol
-> Bearing mighty axes, the Hîr-Hathol charge bravely deep into the enemies ranks, sowing terror as they go.
+> Bearing mighty axes, the Hîr-Hathol charge bravely deep into the enemies ranks, sowing terror as they go.<br /><br />Size: 30<br />Damage: 135<br />Toughness: 50<br />Pursuit: 25<br />Screen: 0<br />Counters: Pikemen, Monster
 * Falathrim Haven-Guards
 > The guards of the havens of the Elves, the Guard is among the closest thing to a militia that the Elves have.
 * Marchwardens
