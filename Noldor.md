@@ -16,7 +16,7 @@ The Noldor Elves are the second clan of the elves that completed the Great Journ
 
 | Cultural Pillar | Type |
 | ------------- | ------------- |
-| Heritage | Quendi Heritage |
+| Heritage | Calaquendi Heritage |
 | Martial Custom | Martial: Equal |
-| Language | Quenya Language |
-| Aesthetics | Minyar Aesthetics |
+| Language | Sindarin Language |
+| Aesthetics | Noldor Aesthetics |
