@@ -4,6 +4,13 @@ The Nandor Elves are those of the third clan of the Great Journey that remained 
 
 ### Traditions
 
+| Tradition | Description |
+| ------------- | ------------- |
+| Content Cell | Content Cell |
+| Content Cell | Content Cell |
+| Content Cell | Content Cell |
+| Content Cell | Content Cell |
+
 ### Cultural Pillars
 
 | Cultural Pillar | Type |
