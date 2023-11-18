@@ -11,6 +11,7 @@
 * Haradwaith
 * Iron Mountains
 * Khand
+* https://github.com/Jaco-Daan/realms_in_exile_wiki/wiki/Lindon[Lindon]
 * Misty Mountains
 * Mordor
 * Orrostar Noldoro
