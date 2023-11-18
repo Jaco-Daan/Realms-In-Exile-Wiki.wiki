@@ -4,6 +4,13 @@ The Teleri Elves, also known as the Falmari Elves, are those of the Teleri clan 
 
 ### Traditions
 
+| Tradition | Description |
+| ------------- | ------------- |
+| Content Cell | Content Cell |
+| Content Cell | Content Cell |
+| Content Cell | Content Cell |
+| Content Cell | Content Cell |
+
 ### Cultural Pillars
 
 | Cultural Pillar | Type |
