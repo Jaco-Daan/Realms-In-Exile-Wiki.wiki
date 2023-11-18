@@ -4,6 +4,12 @@ The Tatyar were the second Clan of the elves of Cuiviénen before the Great Marc
 
 ### Traditions
 
+| Tradition | Description |
+| ------------- | ------------- |
+| Expert Artisans | **Characters** of this **Culture** produce higher-quality **Artifacts** when completing an _Artisan_ **Inspiration**<br />**Characters** of this **Culture** produce higher-quality **Artifacts** when completing a _Weaver_ **Inspiration**<br /><br />_All Tatyar Counties:_<br />**Building** Construction Cost: -5% |
+| Industrious | Gain _25_ **Development Growth** when a **Building** is constructed (up to once a year)<br /><br />_All Tatyar Characters:_<br />**Stress** Gain: +15%<br />**Building** Construction Time: -15% |
+
+
 ### Cultural Pillars
 
 | Cultural Pillar | Type |
@@ -11,4 +17,4 @@ The Tatyar were the second Clan of the elves of Cuiviénen before the Great Marc
 | Heritage | Quendi Heritage |
 | Martial Custom | Martial: Equal |
 | Language | Quenya Language |
-| Aesthetics | Minyar Aesthetics |
+| Aesthetics | Tatyar Aesthetics |
