@@ -4,6 +4,11 @@ The Nelyar were the third Clan of the elves of Cuiviénen before the Great March
 
 ### Traditions
 
+| Tradition | Description |
+| ------------- | ------------- |
+| Forest Folk | Quendi Heritage |
+| Prolific Hunters | Delay between _Hunt_ **Activities**: -50%<br />_Hunter_ **Trait** is seen as **Prestigious**<br />**Characters** gian _Hunter_ **Traits** more often<br /><br />_All Nelyar Characters:_<br />**Travel** Speed: +15% |
+
 ### Cultural Pillars
 
 | Cultural Pillar | Type |
@@ -11,4 +16,4 @@ The Nelyar were the third Clan of the elves of Cuiviénen before the Great March
 | Heritage | Quendi Heritage |
 | Martial Custom | Martial: Equal |
 | Language | Quenya Language |
-| Aesthetics | Minyar Aesthetics |
+| Aesthetics | Nelyar Aesthetics |
