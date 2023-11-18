@@ -4,6 +4,13 @@ The Elves of the Falas, or havens, the Falathrim are those Elves, primarily of S
 
 ### Traditions
 
+| Tradition | Description |
+| ------------- | ------------- |
+| Content Cell | Content Cell |
+| Content Cell | Content Cell |
+| Content Cell | Content Cell |
+| Content Cell | Content Cell |
+
 ### Cultural Pillars
 
 | Cultural Pillar | Type |
