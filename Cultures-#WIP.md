@@ -1,3 +1,10 @@
+# Shortcuts
+
+* 
+* 
+* 
+* 
+
 # Human Cultures
 
 # Elven Cultures
