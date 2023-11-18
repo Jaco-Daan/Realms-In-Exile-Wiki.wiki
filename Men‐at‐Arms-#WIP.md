@@ -1,6 +1,6 @@
 # Shortcuts:
 
-*
+* [Noldor MaA](https://github.com/Jaco-Daan/realms_in_exile_wiki/wiki/Men%E2%80%90at%E2%80%90Arms-%23WIP#noldor-men-at-arms)
 * 
 *
 * 
