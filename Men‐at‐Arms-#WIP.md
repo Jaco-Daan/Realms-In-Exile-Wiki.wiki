@@ -119,12 +119,37 @@
 
 ### Dunedain Men-at-Arms
 
+* Dunedain Soldiers - Dúnedain Horsemen
+> With mighty swords and heavy armor, the Dúnedain march forth to ensure their place in Middle-earth.<br /><br />Size: 40<br />Damage: 110<br />Toughness: 60<br />Pursuit: 0<br />Screen: 50<br />Counters: Pikemen, Archers
+* Dunedain Archers - Dúnedain Archers
+> Many wielding the steelbows of their forefathers, the Dúnedain unleash a hail of steel.<br /><br />Size: 75<br />Damage: 75<br />Toughness: 30<br />Pursuit: 5<br />Screen: 15<br />Counters: Skirmishers, Heavy Cavalry
+* Dunedain Knights - Dúnedain Horsemen
+> In the wide plains of Middle-erath, the Dúnedain have taken up the bridle and now stand astride steeds bearing steel hides.<br /><br />Size: 40<br />Damage: 150<br />Toughness: 50<br />Pursuit: 20<br />Screen: 10<br />Counters: Archers
+* Dunedain Elites - Araduir-i-Dúnedain
+> The High-Lords of the Dúnedain, their lineages ancient beyond count, stand as among the mightiest of Men in all of Middle-earth.<br /><br />Size: 60<br />Damage: 75<br />Toughness: 40<br />Pursuit: 0<br />Screen: 40<br />Counters: Pikemen, Archers
+
 ### Arnorian Men-at-Arms
+
+* Arnorian Soldiers
+> The foot-soldiers of Arnor, these warriors are known for their heavy armor and ability with spear, shield, and sword.<br /><br />Size: 75<br />Damage: 33<br />Toughness: 35<br />Pursuit: 0<br />Screen: 29<br />Counters: Light Cavalry, Heavy Cavalry, Camel Cavalry 
+* Arnorian Bowmen
+> Arnor possesses a long tradition of archery, in hunting, recreation, and in warfare. The most skilled and strong of the Arnorians are rumored to even wield heirloom steelbows.<br /><br />Size: 75<br />Damage: 27<br />Toughness: 26<br />Pursuit: 0<br />Screen: 0<br />Counters: Skirmishers
+* Arnorian Cavalry
+> In comparison to Gondor, the wide plains of Arnor led to a swift adopting of cavalry in both civil and military life. The cavalry of Arnor, while not the greatest in the world, is known for their fine breeding and well-equipped nature.<br /><br />Size: 50<br />Damage: 105<br />Toughness: 52<br />Pursuit: 22<br />Screen: 20<br />Counters: Skirmishers, Archers
+* Wardens of Annuminas
+> An elite of an elite, the Wardens of Annúminas are the guardians of the city of Elendil, pulling from the greatest warriors of the Dúnedain.<br /><br />Size: 75<br />Damage: 72<br />Toughness: 40<br />Pursuit: 0<br />Screen: 20<br />Counters: Pikemen
 
 ### Gondorian Men-at-Arms
 
 ### Northern Dunedain Men-at-Arms
 
+* Dunedain Rangers
+> Grim in appearance and clad in grey and dark green, the Rangers of the North are amongst the last remnant of the Dúnedain of the North.<br /><br />Size: 50<br />Damage: 40<br />Toughness: 60<br />Pursuit: 25<br />Screen: 50<br />Counters: Archers, Light Cavalry, Skirmishers
+* Dunedain Wardens
+> With spear and shield in hand, these rangers keep foes at bay while their bow wielding brethren deal the killing strike.<br /><br />Size: 50<br />Damage: 50<br />Toughness: 58<br />Pursuit: 0<br />Screen: 20<br />Counters: Light Cavalry, Heavy Cavalry, Camel Cavalry
+* Dunedain Outriders
+> Speed is required to patrol the vast and wild lands of Eriador. These Dúnedain are well suited to long and arduous journeys, with only their mounts for company.<br /><br />Size: 70<br />Damage: 35<br />Toughness: 24<br />Pursuit: 35<br />Screen: 30<br />Counters: Archers
+ 
 ### Black Numenorean Men-at-Arms
 
 * Abrazanim Nardutârik
