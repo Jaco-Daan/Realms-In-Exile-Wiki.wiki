@@ -1,3 +1,22 @@
+# Shortcuts:
+
+*
+* 
+*
+* 
+*
+* 
+*
+* 
+*
+*  
+*
+* 
+*
+* 
+*
+* 
+
 # Elven Men-at-Arms
 
 ### Noldor Men-at-Arms
