@@ -15,7 +15,7 @@ The Elves of the Falas, or havens, the Falathrim are those Elves, primarily of S
 
 | Cultural Pillar | Type |
 | ------------- | ------------- |
-| Heritage | Quendi Heritage |
+| Heritage | Lomiquendi Heritage |
 | Martial Custom | Martial: Equal |
-| Language | Quenya Language |
-| Aesthetics | Minyar Aesthetics |
+| Language | Sindarin Language |
+| Aesthetics | Falathrim Aesthetics |
