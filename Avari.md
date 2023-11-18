@@ -13,7 +13,7 @@
 
 | Cultural Pillar | Type |
 | ------------- | ------------- |
-| Heritage | Quendi Heritage |
+| Heritage | Moriquendi Heritage |
 | Martial Custom | Martial: Equal |
-| Language | Quenya Language |
-| Aesthetics | Minyar Aesthetics |
+| Language | Avarin Language |
+| Aesthetics | Avari Aesthetics |
