@@ -35,18 +35,12 @@
 
 ### 4th Generation
 
-* Mithrim
-> The Mithrim, or North-Sindar, referred to the Sindar of Mithrim and northern Beleriand. While mainly Teleri in origin, a tradition lingered that some were in fact Noldor who failed to embark because they had either explored too far or had struck up friendships with the Teleri who came up behind.<br /><br />The Mithrim were the first of the Sindar encountered by the returning Noldor Elves. The Sindar of Doriath had for long viewed the northern Sindar as suspect, due to their dialect, relative seclusion, and proximity to Angband. The North-Sindar in turn viewed the Doriathrim as haughty, and later grudged that the Doriathrim had abandoned them to the whims of Morgoth. As a result, the Mithrim disclaimed the kingship of Thingol and swore their full fealty to the Noldor High-Kings. In time, the two groups were melded into one people.<br /><br />The exilic Noldor dialect of Sindarin was based foremost in the Mithrim's northern Sindarin, and integrated many Quenya elements, compared to the 'proper' Sindarin of Doriath.
-* Laiquendi
-> The Laiquendi, or Green-Elves, are the Nandor who entered Beleriand under the rule of King Denethor(In Nandorin: Danitharo). After the death of Denethor during the First Battle of Beleriand, the Laiquendi became more reclusive, shying away from the wars against Morgoth and seeking defense in obscurity. They were ruled by lords and councils of local leaders, swearing to no king - until the founding of Lindon, at which point they swore allegiance to Erenion Gil-galad, dwelling in the south of Harlindon.
-* Sirrandrai
-> The Sîrrandrai are Elves of Nandor descent, akin to the Laiquendi, who did not enter into Beleriand. They remained behind in the woods and plains of Eriador under the rule of King Bornmîr. While largely migratory, they also established a permanent realm in the lands later known as Sîrgala between the Baranduin and Ered Luin, which one day became the southern lands of Arthedain.<br /><br />During the War of the Elves and Sauron, Sîrgala was greatly devastated by Sauron's advancing armies, with the Sîrrandrai fleeing into Lindon and over the Sea to Valinor. While some returned to Sîrgala after the War, their former domains saw increasing numbers of Dunedain settlers thereon. While friendly and cooperative, the growing Dúnedain population resulted in a changing of the identity of their ancient homeland, and more and more of the Sîrrandrai acknowledged the reality that their land was passing from their hands, with the last rulers of Sîrgala, Merethorn & Eliniel, ceding formal rulership of the land to the Dunedain lord Elendil.<br /><br />Afterwards, what Sîrrandrai were left slowly departed the land for Harlindon or Valinor, but a small group remained in the Tower Hills, where they could keep watch over the lands they once had owned, and what few kin may have remained there.
-* Galadhrim
->The Elves of Lothlorieb in the Third Age are the result of melding between Sindar Elves fleeing Beleriand after the War of Wrath and Silvan Elves settled there since the Great Journey with slight Noldor Elves in influences brought by Lady Galadriel and her followers from Ost-in-Edhil. Under the protection of Nenya, they have remained prosperous and peaceful, and their lives of serene spiritual and calm festivity hides a people who are fierce warriors if any would assail their forest.
-* Lasgalendrim
->The Wood-Elves, the Lasgalendrim, are the Second Age and Third Age inhabitants of the Kingdom of Greenwood and later Mirkwood. After Oropher came from Beleriand, following the War of Wrath, and established his kingship in the Greenwood, his Sindar Elves people mingled with the Silvan Elves into the current Lasgalendrim. The Lasgalendrim are fierce when provoked, and somewhat isolationist in their outlook, but are otherwise jovial and festive sorts.
-* Silvan
-> The Silvan Elves are those of the Teleri which remained in the Greenwood in the First Age, refusing to move westward and continue the Great Journey.<br /><br />A rural and rustic people, the Silvan elves developed their own dialect of Nandorin, which would see some preservation in Greenwood Sindarin. They had a particular reverence for the Vala Orome, who they named Tauron, the Lord of the Forests.
+* [Mithrim](https://github.com/Jaco-Daan/Realms-In-Exile-Wiki/wiki/Mithrim)
+* [Laiquendi](https://github.com/Jaco-Daan/Realms-In-Exile-Wiki/wiki/Laiquendi)
+* [Sirrandrai](https://github.com/Jaco-Daan/Realms-In-Exile-Wiki/wiki/Sirrandrai)
+* [Galadhrim](https://github.com/Jaco-Daan/Realms-In-Exile-Wiki/wiki/Galadhrim)
+* [Lasgalendrim](https://github.com/Jaco-Daan/Realms-In-Exile-Wiki/wiki/Lasgalendrim)
+* [Silvan](https://github.com/Jaco-Daan/Realms-In-Exile-Wiki/wiki/Silvan)
 
 # Dwarven Cultures
 
