@@ -19,85 +19,14 @@
 
 # Elven Men-at-Arms
 
-### Noldor Men-at-Arms
+* [Noldor MaA](https://github.com/Jaco-Daan/Realms-In-Exile-Wiki/wiki/Noldor-Men%E2%80%90at%E2%80%90Arms)
+* [Sindar MaA](https://github.com/Jaco-Daan/Realms-In-Exile-Wiki/wiki/Sindar-Men%E2%80%90at%E2%80%90Arms)
+* [Galadhrim MaA](https://github.com/Jaco-Daan/Realms-In-Exile-Wiki/wiki/Galadhrim-Men%E2%80%90at%E2%80%90Arms)
+* [Lasgalendrim MaA](https://github.com/Jaco-Daan/Realms-In-Exile-Wiki/wiki/Lasgalendrim-Men%E2%80%90at%E2%80%90Arms)
+* [Penni MaA](https://github.com/Jaco-Daan/Realms-In-Exile-Wiki/wiki/Penni-Men%E2%80%90at%E2%80%90Arms)
+* [Cuind MaA](https://github.com/Jaco-Daan/Realms-In-Exile-Wiki/wiki/Cuind-Men%E2%80%90at%E2%80%90Arms)
 
-* Noldor Swordsmen
-> The swordsmen of the Ñoldor bear heavy armor and mighty swords, unflinching and strong. Few can contest them in combat.<br /><br />Size: 20<br />Damage: 175<br />Toughness: 125<br />Pursuit: 10<br />Screen: 30<br />Counters: Pikemen, Monster
-* Noldor Glaivesmen
-> The spearmen of the Ñoldor have broad shields and form a wall of steel that all but the most steadfast of foes will shatter upon.<br /><br />Size: 20<br />Damage: 125<br />Toughness: 160<br />Pursuit: 0<br />Screen: 40<br />Counters: Monster, Light Cavalry, Heavy Cavalry
-* Noldor Archers
-> While not the greatest archers of the Eldar, the Ñoldor are among the most heavily armored, and their mighty bows still sing a song of ruin to their foes.<br /><br />Size: 20<br />Damage: 150<br />Toughness: 100<br />Pursuit: 30<br />Screen: 0<br />Counters: Skirmishers, Light Cavalry, Heavy Cavalry
-* Noldor Cavalry
-> The mightiest cavalry of the Eldar, the Ñoldor cavalry bear heavy armor and weaponry, a hammer to shatter all before them.<br /><br />Size: 15<br />Damage: 300<br />Toughness: 150<br />Pursuit: 60<br />Screen: 60<br />Counters: Skirmishers, Archers
-* Noldor Veterans
-> Veterans of a thousand battles, these mighty warriors are unparalleled by any mortal race, with some having fought as far back as the Dagor-nuin-Giliath.<br /><br />Size: 10<br />Damage: 475<br />Toughness: 525<br />Pursuit: 20<br />Screen: 80<br />Counters: Skirmishers, Pikemen, Archers, Monster
-* Song Smiths
-> Of song was the world made, and it resounds in it still. The High-Elves of Middle-earth preserve most the lore of Songs of Power, and the damage they can deal.<br /><br />Size: 10<br />Siege Tier: 4<br />Siege Value: 0.4
 
-### Sindar Men-at-Arms
-
-* Sindar Nobility
-> The nobility of the Sindar are less war-tested than the Ñoldor, but are still capable of valor when roused.<br /><br />Size: 20<br />Damage: 175<br />Toughness: 100<br />Pursuit: 40<br />Screen: 40<br />Counters: Skirmishers, Archers
-* Hîr-Hathol
-> Bearing mighty axes, the Hîr-Hathol charge bravely deep into the enemies ranks, sowing terror as they go.<br /><br />Size: 30<br />Damage: 135<br />Toughness: 50<br />Pursuit: 25<br />Screen: 0<br />Counters: Pikemen, Monster
-* Falathrim Haven-Guards
-> The guards of the havens of the Elves, the Guard is among the closest thing to a militia that the Elves have.<br /><br />Size: 50<br />Damage: 45<br />Toughness: 50<br />Pursuit: 0<br />Screen: 40<br />Counters: Light Cavalry, Heavy Cavalry
-* Marchwardens
-> Small groups patrolling the forest deeps since the days of Doriath, the Marchwardens of the Sindar are among the greatest archers in the world.<br /><br />Size: 30<br />Damage: 100<br />Toughness: 75<br />Pursuit: 30<br />Screen: 0<br />Counters: Skirmishers, Monster, Light Cavalry, Heavy Cavalry
-
-### Galadhrim Men-at-Arms
-
-* Galadhrim Warriors
-> Warriors of Lothlorien, the Galadhrim are sworn to fight for their Lord and Lady.<br /><br />Size: 40<br />Damage: 60<br />Toughness: 60<br />Pursuit: 0<br />Screen: 10<br />Counters: Pikemen
-* Knights of Amroth
-> Knights sworn of old to the Kings of Lothlorien, though never many, they ride fine steeds into battle.<br /><br />Size: 25<br />Damage: 120<br />Toughness: 75<br />Pursuit: 20<br />Screen: 0<br />Counters: Skirmishers, Archers
-* Galadhrim Wardens
-> The Wardens patrol the borders of Lorien, on ground and from tree-top.<br /><br />Size: 60<br />Damage: 21<br />Toughness: 36<br />Pursuit: 10<br />Screen: 16<br />Counters: Skirmishers, Heavy Infantry
-* Galadhrim Archers
-> While all Elves are adept at the use of a bow, these archers are hand-picked from among the Galadhrim for their exceptional skill.<br /><br />Size: 40<br />Damage: 60<br />Toughness: 45<br />Pursuit: 30<br />Screen: 0<br />Counters: Skirmishers, Monster, Light Cavalry, Heavy Cavalry
-* Galadhrim Sentinels
-> Armed with pikes and well-armored, the sentinels form a potent defense against all who would menace Lorien.<br /><br />Size: 40<br />Damage: 50<br />Toughness: 75<br />Pursuit: 0<br />Screen: 15<br />Counters: Pikemen, Light Cavalry, Heavy Cavalry
-
-### Lasgalendrim Men-at-Arms
-
-* Gilded Guard
-> Heavily armored and bearing great spears, the Gilded Guard is known as the most durable force in the Greenwood.<br /><br />Size: 40<br />Damage: 45<br />Toughness: 65<br />Pursuit: 0<br />Screen: 15<br />Counters: Light Cavalry, Heavy Cavalry
-* Greenwood Swordsmen
-> Bearing finely wrought armor with the appearence of lacquered wood, the swordsmen of Greenwood advance in formation, slicing down their foes.<br /><br />Size: 50<br />Damage: 52<br />Toughness: 35<br />Pursuit: 0<br />Screen: 10<br />Counters: Pikemen
-* Greenwood Archers
-> Bearing finely wrought armor with the appearence of lacquered wood, the archers of Greenwood strike their foes from afar.<br /><br />Size: 50<br />Damage: 60<br />Toughness: 30<br />Pursuit: 25<br />Screen: 0<br />Counters: Skirmishers
-* Silvan Rangers
-> Pulled from the Silvan natives of Greenwood, these rangers are adept at stalking the forest unseen and keeping watch on its borders.<br /><br />Size: 75<br />Damage: 15<br />Toughness: 32<br />Pursuit: 15<br />Screen: 15<br />Counters: Skirmishers
-* Royal Elk Riders
-> The personal retinue of the Elvenking, the Elk Riders are known for their noble, yet dangerous, mounts, which they seem to move as one with.<br /><br />Size: 30<br />Damage: 135<br />Toughness: 50<br />Pursuit: 30<br />Screen: 30<br />Counters: Skirmishers, Heavy Infantry, Archers, Light Cavalry
-* Theladagnyr
-> Wielding double-bladed staffs, the Theladagnyr are the special force deployed against all sort of terrible beast - wolves, spiders, or drakes.<br /><br />Size: 40<br />Damage: 50<br />Toughnes: 70<br />Pursuit: 25<br />Screen: 0<br />Counters: Monster, Heavy Cavalry
-
-### Penni Men-at-Arms
-
-* Nelyarin Bowmen
-> Steeped in the traditions of their forefathers, the Nelyar and their heirs are adept wielders of the bow.<br /><br />Size: 80<br />Damage: 44<br />Toughness: 15<br />Pursuit: 30<br />Screen: 0<br />Counters: Skirmishers
-* Nelyarin Swordsmen
-> Though the sword is not the traditional weapon of the Nelyar, even they have adapted to its use.<br /><br />Size: 60<br />Damage: 32<br />Toughness 40<br />Pursuit: 0<br />Screen: 15<br />Counters: Pikemen
-* Nelyarin Pikemen
-> Steeped in the traditions of their forefathers, the Nelyar and their heirs are adept wielders of the pike.<br /><br />Size: 60<br />Damage: 30<br />Toughness: 40<br />Pursuit: 0<br />Screen: 10<br />Counters: Light Cavalry, Heavy Cavalry
-* Nelornieth Watch
-> Guardians of the realm of Nelornieth, the Watch keeps a wary eye on all who dwell beyond it.
-* Neldoreth Borderwardens
-> Guardians of their realm, it is the Borderwardens who ensure the safety of their kin within.<br /><br />Size: 30<br />Damage: 160<br />Toughness: 40<br />Pursuit: 50<br />Screen: 100<br />Counters: Skirmishers, Monster, Heavy Infantry
-* Nuïnevari
-> Nuïnevari, 'Spirits of the River', refer to the lesser Fay who dwelled in Middle-earth. These specific Nuïnevari have made a pact with the local Elves, living with them and helping them defend their realm.<br /><br />Size: 10<br />Damage: 380<br />Toughness: 220<br />Pursuit: 30<br />Screen: 30<br />Counters: Archers, Skirmishers, Pikemen, Heavy Infantry
-
-### Cuind Men-at-Arms
-
-* Tatyarin Harriers
-> Adapting to the dense forests and jungles of the South, these Tatyar wield thin, deadly javelins with unerring accuracy.<br /><br />Size: 80<br />Damage: 20<br />Toughness: 25<br />Pursuit: 10<br />Screen: 15<br />Counters: Heavy Infantry
-* Tatyarin Rangers
-> These masters of the bow combine their Tatyarin heritage with new tactics more fitting in their dense environment.<br /><br />Size: 80<br />Damage: 50<br />Toughness: 20<br />Pursuit: 30<br />Screen: 15<br />Counters: Skirmishers, Light Cavalry
-* Tatyarin Guardians
-> These masterful swordsmen are a force to be reckoned with, training for centuries to be the last line of defence of their hidden refuges.<br /><br />Size: 50<br />Damage: 40<br />Toughness: 60<br />Pursuit: 5<br />Screen: 10<br />Counters: Pikemen, Heavy Cavalry
-* Cuind Wanderers
-> The Cuind Tribe of Avari have always been travelers at heart, in the distant past crossing the length of Middle-earth to take up residence in the forests and jungles of the South. These intrepid elves now put the weight of their experience to the test to protect their people.<br /><br />Size: 20<br />Damage: 120<br />Toughness: 60<br />Pursuit: 100<br />Screen: 20<br />Counters: Archers, Monster
 
 ### Sirrandrai Men-at-Arms
 
