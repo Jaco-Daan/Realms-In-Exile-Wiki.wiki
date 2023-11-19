@@ -2,6 +2,7 @@
 
 * [Elven Men-at-Arms](https://github.com/Jaco-Daan/Realms-In-Exile-Wiki/wiki/Men%E2%80%90at%E2%80%90Arms-%23WIP#elven-men-at-arms)
 * [Human Men-at-Arms](https://github.com/Jaco-Daan/Realms-In-Exile-Wiki/wiki/Men%E2%80%90at%E2%80%90Arms-%23WIP#human-men-at-arms)
+* [Dwarven Men-at-Arms](https://github.com/Jaco-Daan/Realms-In-Exile-Wiki/wiki/Men%E2%80%90at%E2%80%90Arms-%23WIP#dwarven-men-at-arms)
 
 # Elven Men-at-Arms
 
