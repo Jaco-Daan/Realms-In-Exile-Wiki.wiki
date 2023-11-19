@@ -14,79 +14,17 @@
 * [Lasgalendrim MaA](https://github.com/Jaco-Daan/Realms-In-Exile-Wiki/wiki/Lasgalendrim-Men%E2%80%90at%E2%80%90Arms)
 * [Penni MaA](https://github.com/Jaco-Daan/Realms-In-Exile-Wiki/wiki/Penni-Men%E2%80%90at%E2%80%90Arms)
 * [Cuind MaA](https://github.com/Jaco-Daan/Realms-In-Exile-Wiki/wiki/Cuind-Men%E2%80%90at%E2%80%90Arms)
-
-
-
-### Sirrandrai Men-at-Arms
-
-* Sîrrandrai Defenders
-> These stealthy skirmishers stalk the forests and hills, watching for any who break the peace of the elves.<br /><br />Size: 80<br />Damage: 16<br />Toughness: 24<br />Pursuit: 10<br />Screen: 16<br />Counters: Heavy Infantry
-* Sîrrandrai Sentinels
-> Eagle-eyed archers, few can hope to survive volleys of their arrows and fewer still would dare to twice.<br /><br />Size: 60<br />Damage: 45<br />Toughness: 25<br />Pursuit: 30<br />Screen: 0<br />Counters: Skirmishers, Light Cavalry
-* Sîrrandrai Veterans
-> The few survivors of the Last Alliance and their chosen students, these heavily armoured warriors are the prefect examples of elven might.<br /><br />Size: 60<br />Damage: 60<br />Toughness: 80<br />Pursuit: 10<br />Screen: 30<br />Counters: Pikemen, Monster
-* Sîrrandrai Riders
-> In the wake of the destruction of much of the forests of Eriador, these Sîrrandrai have taken to mounted combat, riding swift steeds into the flanks of their enemies.<br /><br />Size: 40<br />Damage: 80<br />Toughness: 80<br />Pursuit: 100<br />Screen: 30<br />Counters: Archers
-* Wardens of Sîrgala
-> The greatest guardians of all Sîrgala, these elite pikemen have broken before no foe, nor shall they while the Light of the Elves still shines in Middle-earth.<br /><br />Size: 40<br />Damage: 60<br />Toughness: 120<br />Pursuit: 0<br />Screen: 10<br />Counters: Light Cavalry, Heavy Cavalry
-
-### Laiquendi Men-at-Arms
-
-* Laiquendi Ambushers
-> The heritage of Laiquendi warfare has always been one of stealth, exemplified by none better than the ambushers. Striking from the shadows, they shower their foes with arrows and fade away as quickly as they appeared - leaving no trace but their slain enemies.
-* Laiquendi Spearmen
-> The spear and the bow have ever been the weapons of choice of the Laiquendi and these elves are among the greatest masters of the spear. Their main role being to shield the deadly bowmen from attack, these warriors are formidable in their own right.
-* Laiquendi Scouts
-> Elite trackers and warriors of the Laiquendi, these scouts watch enemy forces, drawing them deeper into the hills and forests where the bulk of Laiquendi forces wait in ambush. Few foes ever escape the snare of the Green-Elves once seen, fewer still once battle is joined.
-* Rangers of Ossiriand
-> Wielding high-poundage longbows - a weapon of choice of the Laiquendi - these masterful archers can punch through all but the strongest armour with unfailing accuracy, quickly fading away into the forests as soon as the battle is done.
+* [Sirrandrai MaA](https://github.com/Jaco-Daan/Realms-In-Exile-Wiki/wiki/Sirrandrai-Men%E2%80%90at%E2%80%90Arms)
+* [Laiquendi MaA](https://github.com/Jaco-Daan/Realms-In-Exile-Wiki/wiki/Laiquendi-Men%E2%80%90at%E2%80%90Arms)
 
 # Human Men-at-Arms
 
-### Numenorean Men-at-Arms
+* [Numenorean MaA](https://github.com/Jaco-Daan/Realms-In-Exile-Wiki/wiki/Numenorean-Men%E2%80%90at%E2%80%90Arms)
+* [Dunedain MaA](https://github.com/Jaco-Daan/Realms-In-Exile-Wiki/wiki/Dunedain-Men%E2%80%90at%E2%80%90Arms)
+* [Arnorian MaA](https://github.com/Jaco-Daan/Realms-In-Exile-Wiki/wiki/Arnorian-Men%E2%80%90at%E2%80%90Arms)
+* Gondorian Men-at-Arms
+* [Northern Dunedain MaA](https://github.com/Jaco-Daan/Realms-In-Exile-Wiki/wiki/Northern-Dunedain-Men%E2%80%90at%E2%80%90Arms)
 
-* Numenorean Soldiers - Soldiers of Númenor
-> Soldiers of Númenor, bearing heavy armour and weapons wrought with spells of power.<br /><br />Size: 50<br />Damage: 110<br />Toughness: 60<br />Pursuit: 0<br />Screen: 50<br />Counters: Pikemen, Archers
-* Numenorean Archers - Steel-bows of Númenor
-> Archers of Númenor bearing the legendary steel great-bows, with range and power unparalleled among men.<br /><br />Size: 100<br />Damage: 75<br />Toughness: 30<br />Pursuit: 5<br />Screen: 15<br />Counter: Skirmishers, Heavy Cavalry
-* Numenorean Knights - Knights of Númenor
-> Knights of Númenor, bearing heavy armour, well bred horses, and weapons wrought with spells of power.<br /><br />Size: 50<br />Damage: 150<br />Toughness: 50<br />Pursuit: 20<br />Screen: 10<br />Counters: Archers
-* Numenorean Elites - Tirista n'Tar-Aran
-> The elite guard of Númenor, bearing heavy armour and weapons wrought with spells of power.<br /><br />Size: 75<br />Damage: 75<br />Toughness: 40<br />Pursuit: 0<br />Screen: 40<br />Counters: Pikemen, Archers
-
-### Dunedain Men-at-Arms
-
-* Dunedain Soldiers - Dúnedain Horsemen
-> With mighty swords and heavy armor, the Dúnedain march forth to ensure their place in Middle-earth.<br /><br />Size: 40<br />Damage: 110<br />Toughness: 60<br />Pursuit: 0<br />Screen: 50<br />Counters: Pikemen, Archers
-* Dunedain Archers - Dúnedain Archers
-> Many wielding the steelbows of their forefathers, the Dúnedain unleash a hail of steel.<br /><br />Size: 75<br />Damage: 75<br />Toughness: 30<br />Pursuit: 5<br />Screen: 15<br />Counters: Skirmishers, Heavy Cavalry
-* Dunedain Knights - Dúnedain Horsemen
-> In the wide plains of Middle-erath, the Dúnedain have taken up the bridle and now stand astride steeds bearing steel hides.<br /><br />Size: 40<br />Damage: 150<br />Toughness: 50<br />Pursuit: 20<br />Screen: 10<br />Counters: Archers
-* Dunedain Elites - Araduir-i-Dúnedain
-> The High-Lords of the Dúnedain, their lineages ancient beyond count, stand as among the mightiest of Men in all of Middle-earth.<br /><br />Size: 60<br />Damage: 75<br />Toughness: 40<br />Pursuit: 0<br />Screen: 40<br />Counters: Pikemen, Archers
-
-### Arnorian Men-at-Arms
-
-* Arnorian Soldiers
-> The foot-soldiers of Arnor, these warriors are known for their heavy armor and ability with spear, shield, and sword.<br /><br />Size: 75<br />Damage: 33<br />Toughness: 35<br />Pursuit: 0<br />Screen: 29<br />Counters: Light Cavalry, Heavy Cavalry, Camel Cavalry 
-* Arnorian Bowmen
-> Arnor possesses a long tradition of archery, in hunting, recreation, and in warfare. The most skilled and strong of the Arnorians are rumored to even wield heirloom steelbows.<br /><br />Size: 75<br />Damage: 27<br />Toughness: 26<br />Pursuit: 0<br />Screen: 0<br />Counters: Skirmishers
-* Arnorian Cavalry
-> In comparison to Gondor, the wide plains of Arnor led to a swift adopting of cavalry in both civil and military life. The cavalry of Arnor, while not the greatest in the world, is known for their fine breeding and well-equipped nature.<br /><br />Size: 50<br />Damage: 105<br />Toughness: 52<br />Pursuit: 22<br />Screen: 20<br />Counters: Skirmishers, Archers
-* Wardens of Annuminas
-> An elite of an elite, the Wardens of Annúminas are the guardians of the city of Elendil, pulling from the greatest warriors of the Dúnedain.<br /><br />Size: 75<br />Damage: 72<br />Toughness: 40<br />Pursuit: 0<br />Screen: 20<br />Counters: Pikemen
-
-### Gondorian Men-at-Arms
-
-### Northern Dunedain Men-at-Arms
-
-* Dunedain Rangers
-> Grim in appearance and clad in grey and dark green, the Rangers of the North are amongst the last remnant of the Dúnedain of the North.<br /><br />Size: 50<br />Damage: 40<br />Toughness: 60<br />Pursuit: 25<br />Screen: 50<br />Counters: Archers, Light Cavalry, Skirmishers
-* Dunedain Wardens
-> With spear and shield in hand, these rangers keep foes at bay while their bow wielding brethren deal the killing strike.<br /><br />Size: 50<br />Damage: 50<br />Toughness: 58<br />Pursuit: 0<br />Screen: 20<br />Counters: Light Cavalry, Heavy Cavalry, Camel Cavalry
-* Dunedain Outriders
-> Speed is required to patrol the vast and wild lands of Eriador. These Dúnedain are well suited to long and arduous journeys, with only their mounts for company.<br /><br />Size: 70<br />Damage: 35<br />Toughness: 24<br />Pursuit: 35<br />Screen: 30<br />Counters: Archers
- 
 ### Black Numenorean Men-at-Arms
 
 * Abrazanim Nardutârik
