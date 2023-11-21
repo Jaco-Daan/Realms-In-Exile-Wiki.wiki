@@ -1,5 +1,5 @@
 # Title History
-
+<br /><br />Cardolan's noble houses had ever been proud ones, and from the Numenorean period were accustomed to a great deal of autonomy. This has its roots in the fact that colonial Minhiriath was both, on paper, a Numenorean colony, and yet also a backwater. Though the neglect of Numenor allowed it to flourish on its own terms, it meant the governors appointed by Numenor did not have much power at all, being more just first among equals to the great noble families which rose up in colonial manors. Though loyal and of the Faithful, they bristled at any attempts to infringe on what they saw as their ancient rights and autonomies, granted during the days of Numenor and confirmed by Elendil (perhaps not explicitly, but he did not much move against them on it). Thus, supporting Thronodor (whether as a king in and of himself, or as a mere sub-prince of the broader Arnorian Realm) allowed them to further secure such privileges and dilute the power of the crown.<br /><br />
 1. Thorondor
 > T.A. 746 - 936
 2. Turambar
