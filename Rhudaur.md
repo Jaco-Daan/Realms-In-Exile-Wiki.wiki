@@ -1,5 +1,5 @@
 # Title History
-
+<br /><br />The Dunedain houses of Rhudaur were primarily founded by adventurous souls who led ambitious expeditions to carve out their own petty kingdoms. Such only occurred in the late Second Age however, and Elendil's kingdom of Arnor allowed for the stabilization of their lands, with Elendil's own decrees placating the Hillmen and Dunedain alike. They were however the region of Arnor least well-integrated into the broader whole, and over time came to feel neglected by Annuminas in favor of the lands of Cardolan and Arthedain. As a result, the chance to support a King who would owe them his throne (Galadhion) was a chance too great to pass up.<br /><br />
 1. Galadhion
 > First King of [Rhudaur](https://github.com/Jaco-Daan/realms_in_exile_wiki/wiki/Rhudaur), Galadhion was known as a vigorous and ambitious king. Galadhion -> Sindarin equivalent of Aldarion.<br /><br />T.A. 745-951
 2. Orodreth
