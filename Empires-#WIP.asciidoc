@@ -17,5 +17,5 @@
 * Orrostar Noldoro
 * Rhovanion
 * Rhun
-* Thani-hazad
+* https://github.com/Jaco-Daan/Realms-In-Exile-Wiki/wiki/Thani%E2%80%90Hazad[Thani-Hazad]
 * Umbar
