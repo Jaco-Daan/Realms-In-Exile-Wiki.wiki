@@ -17,7 +17,7 @@
 8. Tarmacil
 > Prince Tarmacil of Cardolan, first of the Princes of the line of Dol Caladir.<br /><br />T.A. 1278 - 1368
 9. Osthir
-> Last Prince of Cardolan - his daughter is bethrothed and marries King Araphor.<br /><br />T.A. 1346 - 1409
+> Prince Osthir of Cardolan died in the Battle of the Downs, as he was leading the southward thrust to try to relieve Cardolan. He (and his daughter Nirnadel) had been in the north to finalize the betrothal promised to house Caladir by King Argeleb in exchange for their fealty in 1349. Nirnadel's marriage to King Araphor (which would be hastily done in the wake of the invasion's repulsion) was also the pretext for the absorption of the princely title of Cardolan into the royal title of Arthedain (and Arnor), hence its replacement by a royal governorship from thenceon.<br /><br />T.A. 1346 - 1409
 
 # Special Buildings
 
