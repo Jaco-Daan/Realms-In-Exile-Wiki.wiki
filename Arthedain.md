@@ -1,4 +1,5 @@
 # Title History
+<br /><br />Arthedain and its nobility  were the most zealous supporters of the House of Elendil, and the most culturally and religiously conservative of the Dunedain. Somber and pious, they were completely loyal and happily subordinated to Annuminas, giving the Kings a great well of support in the region. They settled the region to be nearest to the Elves of Lindon, as well as their own distant Edainic kin.<br /><br />
 1.  Amlaith 
 > First King of Arthedain. Quarreled with his brothers even long before he ascended the throne, upon his ascension they strove against him, fracturing and destroying the kingdom.<br /><br />T.A. 726 - 946
 2.  Beleg 
