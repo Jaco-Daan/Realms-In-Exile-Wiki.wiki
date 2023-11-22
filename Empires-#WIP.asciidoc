@@ -1,4 +1,5 @@
 * Anduin Vale
+* https://github.com/Jaco-Daan/Realms-In-Exile-Wiki/wiki/Anadune[Anadune]
 * https://github.com/Jaco-Daan/realms_in_exile_wiki/wiki/Arnor[Arnor]
 * Bellakar
 * https://github.com/Jaco-Daan/Realms-In-Exile-Wiki/wiki/Blue-Mountains[Blue Mountains]
@@ -18,4 +19,3 @@
 * Rhovanion
 * Rhun
 * https://github.com/Jaco-Daan/Realms-In-Exile-Wiki/wiki/Thani%E2%80%90Hazad[Thani-Hazad]
-* Umbar
