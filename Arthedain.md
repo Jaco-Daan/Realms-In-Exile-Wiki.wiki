@@ -44,16 +44,16 @@
 
 # Duchies
 
-* Tarmea
-* Eketya
-* Nan Turath
-* Emyn Sul
-* Sarn Athrad
-* Hyarromenya
-* Siragale
-* Norinanya
-* Rammas Forn
-* The Shire
+* [Tarmea](https://github.com/Jaco-Daan/Realms-In-Exile-Wiki/wiki/Tarmea)
+* [Eketya](https://github.com/Jaco-Daan/Realms-In-Exile-Wiki/wiki/Eketya)
+* [Nan Turath](https://github.com/Jaco-Daan/Realms-In-Exile-Wiki/wiki/Nan-Turath)
+* [Emyn Sul](https://github.com/Jaco-Daan/Realms-In-Exile-Wiki/wiki/Emyn-Sul)
+* [Sarn Athrad](https://github.com/Jaco-Daan/Realms-In-Exile-Wiki/wiki/Sarn-Athrad)
+* [Hyarromenya](https://github.com/Jaco-Daan/Realms-In-Exile-Wiki/wiki/Hyarromenya)
+* [Siragale](https://github.com/Jaco-Daan/Realms-In-Exile-Wiki/wiki/Siragale)
+* [Norinanya](https://github.com/Jaco-Daan/Realms-In-Exile-Wiki/wiki/Norinanya)
+* [Rammas Forn](https://github.com/Jaco-Daan/Realms-In-Exile-Wiki/wiki/Rammas-Forn)
+* [The Shire](https://github.com/Jaco-Daan/Realms-In-Exile-Wiki/wiki/The-Shire)
 
 # Region History
 
