@@ -6,7 +6,7 @@
 * Calenardhon
 * Dune Sea
 * Forodwaith
-* Gondor
+* https://github.com/Jaco-Daan/Realms-In-Exile-Wiki/wiki/Gondor[Gondor]
 * Greenwood
 * Haradwaith
 * Iron Mountains
