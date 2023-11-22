@@ -1,0 +1,2 @@
+### Bag End
+Built by Bungo Baggins for his wife Belladonna in Shire Reckoning 1280 (T.A. 2880), Bag End was an exemplar of everything hobbit-holes aspired to be. With many rooms of fine construction and a larder of near legendary status, Bag End was the perfect home for the respectable gentle-hobbit.
