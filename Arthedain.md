@@ -34,51 +34,13 @@
 # Special Buildings
 
 * [Annúminas](https://github.com/Jaco-Daan/Realms-In-Exile-Wiki/wiki/Ann%C3%BAminas)
-
-### Fornost
-
-* Fornost - Elendil's fortified city on the North Downs.
-> The Northtower was built as a cornerstone of the eastern marches built by Elendil after the foundation of [Arnor](https://github.com/Jaco-Daan/realms_in_exile_wiki/wiki/Arnor). This he did not because they marked the eastern boundary of his realm, but because of the dubious loyalties of his eastern subjects, predominantly Hillmen and the proud descendants of ambitious Dúnedain adventurers. He knew that should he face rebellion, or invasion from the eastern mountains, the North Downs and Weather Hills would provide a robust line of defence. In this he proved sadly prescient.<br /><br />Fornost was more than a mere tower. Much like Minas Tirith and Minas Ithil in the south, it was a fortified city in its own right, with myriad halls, markets and gathering places secure behind its great walls and bastions. The garrison at Fornost was responsible for a chain of subordinate fortresses guarding the length of the North Downs, and for protecting the plain separating Fornost from the Weather Hills.
-* Fornost Erain
-> Following the sundering of [Arnor](https://github.com/Jaco-Daan/realms_in_exile_wiki/wiki/Arnor) and the sad decline of Annúminas, the capital of the successor-state of Arthedain (and with it that city’s seeingstone) was moved east to Fornost, which became known as Fornost Erain, the Northtower of Kings.<br /><br />The presence of the Royal Court drew many people to the city, especially from peripheral provinces that had begun to suffer a decline in population and prosperity, and for a time Fornost thrived such that hope was kindled that the North Kingdom might yet undergo a renaissance.
-* Deadman’s Dike
-> Though the fortunes of Arthedain and Fornost occasionally waxed, they mostly waned, and the long war with Angmar gradually bled the Northern Dúnedain  of their strength. The death-blow came in T.A. 1974, when the Witch King finally captured and sacked the city after a brutal siege. There ended both Fornost and the North Kingdom.<br /><br />Thereafter the city slowly disappeared under grassy mounds, and men referred to it as Deadmen's Dike and feared to go there. Yet the Rangers of the North went there and kept an encampment in the ruins of the great hall where once the King had held court.
-* Fornost Renewed
-> With towering walls and high towers, Fornost Erain once more gleams as the shield of the north. In its mighty bastion throng many a soul, soldier and civilian alike, the great city-fortress coming to life once more. A beacon of security and prosperity, the renewal of Fornost is a signal to all of the reborn prosperity of the region.
-
-###  Amon Sûl
-
-* Amon Sûl
-> Amon Sûl was the keystone of the defensive marches built by Elendil, linking Fornost in the north via a chain of subordinate fortifications that stretched through the North Downs and Weather Hills. A beautifully-crafted tower of great height atop an already lofty hill, from its battlements an enemy could be spied approaching many leagues away - even without the palantír that Elendil set here to help maintain communication across his vast kingdom.<br /><br />At the base of the tower was a great door within a mighty archway, on which was carved “Here did Elendil witness the coming of Gil-galad Elven King”. For it was from Amon Sûl that the combined armies of the north marched south to the aid of the South-Kingdom.<br /><br />Following the sundering of [Arnor](https://github.com/Jaco-Daan/realms_in_exile_wiki/wiki/Arnor) Amon Sûl was much disputed between the successor kingdoms, but remained in the hands of Arthedain. The fortification was oft-tested during the wars with Angmar.
-* Ruins of Amon Sul
-> Despite surviving Angmar’s siege in the war of S.A. 1356-1357, Amon Sûl could not withstand the renewed assault of 1409. Greater numbers than ever before were brought out of the north, and no army could resist the onslaught. Though the palantír of Amon Sûl was saved and removed to Fornost, the great tower was overthrown, and King Arveleg slain.<br /><br />His son Araphor, aided by forces from Lindon & Rivendell, was able to drive the enemy back in a victory so great that Angmar would not be able to offer a substantial threat to Arthedain for centuries. But reconstructing the tower was by then beyond the resources of that kingdom, even if they had the skill, and though its strategic location was still advantageous to a defending force it was no longer the defensive keystone of earlier centuries.
-* Amon Sûl Restored
-> The fall of Amon Sûl was a great blow to the dignity and defences of the North Kingdom of old. Now at last it has risen again. With long labour the tower has been rebuilt atop its ancient foundations, in many places using the original stone rescued from the hillside. Though not as tall or skillfully decorated as its predecessor, it is once again a key bastion of the Dúnedain of the North.
-
-###  The Prancing Pony
-
-* he Prancing Pony
-> Bree has always been a center of travel and trade, owing to its key position at the crossroads of the East Road and the North Road. The Angmar wars took a heavy toll though, and now travel has become far less frequent and the North Road is long unused. Despite this, the Prancing Pony Inn has become an important gathering place for both the townsfolk and those, namely Dwarves and Rangers, who still traverse the East Road. The Butterbur family has managed it for a few generations now, and the Inn is unique for having both Human and Hobbit sized accommodations.
-
-###  Bag End
-
-* Bag End
-> Built by Bungo Baggins for his wife Belladonna in Shire Reckoning 1280 (T.A. 2880), Bag End was an exemplar of everything hobbit-holes aspired to be. With many rooms of fine construction and a larder of near legendary status, Bag End was the perfect home for the respectable gentle-hobbit.
-
-###  Great Smials
-
-* Great Smials
-> The ancestral home of the Took family, the many-tunnelled mansion has continuously grown over the years, sprawling in ever more tunnels and holes.
-
-###  Nelvorin
-
-* Nelvorin
-> Though little-known outside of the north, Nelvorin was among the most ancient settlements of Eriador, the site of an ancient shrine that later became an archive and library for the local faithful. Originally named Bar-en-Nêlbórath (Sindarin: "Home of the Three Faithful Ones"), it lay near the source of the river Uialduin where it emerged from the Hills of Evendim.<br /><br />The origins of Nelvorin were mysterious. Evidence of First Age elven occupation could be seen in the stonework reused in the construction of Nelvorin’s early Second Age Edanic shrine. These stones were decorated with ancient Nandorin carvings, seemingly overlaid with later Sindarin lettering of obscure origin and meaning. At a later time numerous Edainic barrows were constructed near the shrine, in number second only to Tyrn Gorthad.<br /><br />A key site of early numenorean contact, the eponymous ‘Three Faithful’ were according to legend Númenórean mariners who remained among the indigenous people of Evendim, long before any concerted attempt at settlement.<br /><br />After the arrival of the numenoreans Nelvorin became a centre of learning, and a symbol of the ancient and continuous presence of the Edainic peoples and their descendants in the Emyn Uial. For long before Beor heard the harping of Finrod his ancestors looked west from Nelvorin, and many of their descendants crossed not the Ered Luin but remained content in the rolling hills, in time mingling with their returning Dúnedain kin, and there they remained even unto the end of the Third Age.
-
-###  Caras Celairnen
-
-* Caras Celairnen
-> Caras Celairnen had a singular history. Situated on a rocky spit of dry land at the otherwise swampy confluence of the Uialduin and the Lhun, this ancient place had been continuously inhabited since the opening years of the Second Age, originally as a small elvish port used for trade with the dwarves and men of Eriador, and later as an early site of numenorean settlement.<br /><br />Briefly the base of operations during Gondor’s military intervention under Eärnur, Caras Celairnen was sheltered from the cruel events that saw the Northern Kingdom fall. Some of its population departed with the armies of Gondor, and others followed Aranarth into the wilds. But a remnant clung on, trading quietly with the Uialdain and the dwarves of the Blue Mountains, and even at times the elves of Lindon.<br /><br />Lordship of the town had been granted to Valandil’s youngest son Silivnir, and though the line was oft-broken it was maintained matrilineally, and it was customary for the lord to be a descendant of Silivnir even at the end of the Third Age.
+* [Fornost](https://github.com/Jaco-Daan/Realms-In-Exile-Wiki/wiki/Fornost)
+* [Amon Sûl](https://github.com/Jaco-Daan/Realms-In-Exile-Wiki/wiki/Amon-S%C3%BBl)
+* [The Prancing Pony](https://github.com/Jaco-Daan/Realms-In-Exile-Wiki/wiki/The-Prancing-Pony)
+* [Bag End](https://github.com/Jaco-Daan/Realms-In-Exile-Wiki/wiki/Bag-End)
+* [Great Smials](https://github.com/Jaco-Daan/Realms-In-Exile-Wiki/wiki/Great-Smials)
+* [Nelvorin](https://github.com/Jaco-Daan/Realms-In-Exile-Wiki/wiki/Nelvorin)
+* [Caras Celairnen](https://github.com/Jaco-Daan/Realms-In-Exile-Wiki/wiki/Caras-Celairnen) 
 
 # Duchies
 
