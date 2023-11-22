@@ -1,3 +1,5 @@
+## Landed Titles
+
 * Anduin Vale
 * https://github.com/Jaco-Daan/Realms-In-Exile-Wiki/wiki/Anadune[Anadune]
 * https://github.com/Jaco-Daan/realms_in_exile_wiki/wiki/Arnor[Arnor]
@@ -19,3 +21,9 @@
 * Rhovanion
 * Rhun
 * https://github.com/Jaco-Daan/Realms-In-Exile-Wiki/wiki/Thani%E2%80%90Hazad[Thani-Hazad]
+
+## Titular Titles
+
+* https://github.com/Jaco-Daan/Realms-In-Exile-Wiki/wiki/Storm%E2%80%90host[Storm-host]
+* Medloshukain
+* The Noldor
