@@ -33,16 +33,9 @@
 
 # Special Buildings
 
-###  Annúminas
+* [Annúminas](https://github.com/Jaco-Daan/Realms-In-Exile-Wiki/wiki/Ann%C3%BAminas)
 
-* Annúminas - The glittering capital of [Arnor](https://github.com/Jaco-Daan/realms_in_exile_wiki/wiki/Arnor), and mightiest of Elendil's great works.
-> Fair Annúminas, the Tower of the West, built by Elendil to be the capital of his Realm in Exile.<br /><br />The greatest of his great works, Annúminas was built as a memory of lost Andúnië in Númenor. Its tall walls, tiered streets and proud towers were built of pale stone that caught the sunset, and the city was set upon the shore of Lake Nennuial like an amber gem in a brooch of sapphire. In the great dome of the Elerrínarondo, chief of the many halls and seat of the king, was kept the Palantír of Annúminas.<br /><br />Annúminas was built in a province already well-populated after a centuries of numenorean settlement, and in places the winding streets of its lower levels revealed traces of the earlier villages that it supplanted and amalgamated. But its upper levels, halls and great boulevards were a masterpiece of Númenórean planning and architecture rivalling any other city in Middle-Earth, even those founded before the Downfall.
-* Ruins of Annúminas
-> [Arnor](https://github.com/Jaco-Daan/realms_in_exile_wiki/wiki/Arnor) never recovered from the terrible losses of the War of the Last Alliance, and there were soon too few people to populate all of the great works of Elendil. Even in the early centuries of the Third Age many of the mansions of Annúminas were shuttered, and by the time of the Division of Arnor it was falling into ruin.<br /><br />The Kings of Arthedain moved the capital to Fornost Erain on the North Downs, and what remained of Annúminas and its environs was joined to the fief of Tarmëa. By the time that Arnor finally fell to the Witch King, Annúminas was once again little more than a series of hamlets connected by overgrown ruins, and the remaining inhabitants joined Arathain in the wild.<br /><br />For the remainder of the Third Age only the Dúnedain  Rangers visited the old city, keeping a camp here from which they kept the watch on the Shire and visited their kin in the Emyn Uial.
-* Annúminas Renewed
-> A dream long hoped for - Annúminas renewed. Mounds of grass and fallen stone have been cleared away to reveal unshakable numenorean foundations. Upon these new halls and towers have been raised - not with quite the same skill and elegance as in the time of Elendil, perhaps, but glorious nonetheless.<br /><br />The jewel of the North Kingdom once again shines as a symbol of the noble history - and miraculous renewal - of the Dúnedain.
-
-###  Fornost
+### Fornost
 
 * Fornost - Elendil's fortified city on the North Downs.
 > The Northtower was built as a cornerstone of the eastern marches built by Elendil after the foundation of [Arnor](https://github.com/Jaco-Daan/realms_in_exile_wiki/wiki/Arnor). This he did not because they marked the eastern boundary of his realm, but because of the dubious loyalties of his eastern subjects, predominantly Hillmen and the proud descendants of ambitious Dúnedain adventurers. He knew that should he face rebellion, or invasion from the eastern mountains, the North Downs and Weather Hills would provide a robust line of defence. In this he proved sadly prescient.<br /><br />Fornost was more than a mere tower. Much like Minas Tirith and Minas Ithil in the south, it was a fortified city in its own right, with myriad halls, markets and gathering places secure behind its great walls and bastions. The garrison at Fornost was responsible for a chain of subordinate fortresses guarding the length of the North Downs, and for protecting the plain separating Fornost from the Weather Hills.
