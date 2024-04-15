@@ -182,12 +182,12 @@
 
 ### Lay of the Children of Húrin
 **Description**
-> 'Lo! The golden dragon of the God of Hell,
-the gloom of the woods of the world now gone,
-the woes of Men, and weeping of Elves
-fading faintly down forest pathways,
-is now to tell, and the name most tearful
-of Níniel the sorrowful, and the name most sad
+> 'Lo! The golden dragon of the God of Hell,  
+the gloom of the woods of the world now gone,  
+the woes of Men, and weeping of Elves  
+fading faintly down forest pathways,  
+is now to tell, and the name most tearful  
+of Níniel the sorrowful, and the name most sad  
 of Thalion's son Túrin o'erthrown by fate.'<br><br/>This beautifully illuminated manuscript contains one of the earliest editions of the Lay of the Children of Húrin, made for the court of king Elu Thingol of Doriath.
 **Benefits**
 
