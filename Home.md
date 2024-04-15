@@ -10,4 +10,5 @@ Here are some links to pages which you might find useful:
 ## [Religions](https://github.com/Jaco-Daan/Realms-In-Exile-Wiki/wiki/Religions-%23WIP)
 ## [Empires](https://github.com/Jaco-Daan/Realms-In-Exile-Wiki/wiki/Empires-%23WIP)
 ## [Men-at-Arms](https://github.com/Jaco-Daan/Realms-In-Exile-Wiki/wiki/Men%E2%80%90at%E2%80%90Arms-%23WIP)
+## [Artifacts](https://github.com/Jaco-Daan/Realms-In-Exile-Wiki/wiki/Unique-Artifacts)
 
